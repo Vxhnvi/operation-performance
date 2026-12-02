@@ -1,0 +1,1001 @@
+order_id,department,category,priority,status,exception_type,start_time,completion_time,turnaround_hours,is_exception,tat_category
+10001,Fulfilment,New Order,Medium,Pending,No Exception,2026-01-01 00:00:00,2026-01-01 07:00:00,7.0,False,Normal
+10002,Customer Support,New Order,High,Delayed,System Issue,2026-01-01 02:00:00,2026-01-02 02:00:00,24.0,True,Very Slow
+10003,Sales,New Order,Medium,Completed,Payment Issue,2026-01-01 04:00:00,2026-01-01 21:00:00,17.0,True,Very Slow
+10004,Fulfilment,Order Processing,Medium,Delayed,Data Error,2026-01-01 06:00:00,2026-01-01 13:00:00,7.0,True,Normal
+10005,Fulfilment,Customer Query,High,Completed,Data Error,2026-01-01 08:00:00,2026-01-01 21:00:00,13.0,True,Slow
+10006,Customer Support,Order Processing,Low,Pending,System Issue,2026-01-01 10:00:00,2026-01-01 15:00:00,5.0,True,Normal
+10007,Sales,Customer Query,High,Pending,Missing Document,2026-01-01 12:00:00,2026-01-02 05:00:00,17.0,True,Very Slow
+10008,Sales,Order Processing,Low,Pending,Data Error,2026-01-01 14:00:00,2026-01-01 17:00:00,3.0,True,Fast
+10009,Fulfilment,Order Processing,High,Completed,System Issue,2026-01-01 16:00:00,2026-01-01 23:00:00,7.0,True,Normal
+10010,Verification,Payment Verification,High,Pending,Payment Issue,2026-01-01 18:00:00,2026-01-02 11:00:00,17.0,True,Very Slow
+10011,Fulfilment,Order Processing,Medium,Completed,System Issue,2026-01-01 20:00:00,2026-01-02 03:00:00,7.0,True,Normal
+10012,Fulfilment,Document Review,Low,Delayed,Data Error,2026-01-01 22:00:00,2026-01-02 19:00:00,21.0,True,Very Slow
+10013,Fulfilment,Payment Verification,Medium,Completed,Payment Issue,2026-01-02 00:00:00,2026-01-02 01:00:00,1.0,True,Fast
+10014,Fulfilment,Order Processing,Low,Delayed,System Issue,2026-01-02 02:00:00,2026-01-02 19:00:00,17.0,True,Very Slow
+10015,Customer Support,New Order,High,Completed,No Exception,2026-01-02 04:00:00,2026-01-02 21:00:00,17.0,False,Very Slow
+10016,Sales,Document Review,High,Delayed,Payment Issue,2026-01-02 06:00:00,2026-01-02 17:00:00,11.0,True,Slow
+10017,Customer Support,Document Review,Low,Pending,No Exception,2026-01-02 08:00:00,2026-01-02 11:00:00,3.0,False,Fast
+10018,Customer Support,Document Review,Medium,Delayed,Missing Document,2026-01-02 10:00:00,2026-01-03 01:00:00,15.0,True,Slow
+10019,Customer Support,Payment Verification,Medium,Pending,Payment Issue,2026-01-02 12:00:00,2026-01-03 09:00:00,21.0,True,Very Slow
+10020,Fulfilment,Order Processing,Medium,Pending,No Exception,2026-01-02 14:00:00,2026-01-03 01:00:00,11.0,False,Slow
+10021,Verification,Order Processing,Medium,Delayed,Data Error,2026-01-02 16:00:00,2026-01-03 08:00:00,16.0,True,Slow
+10022,Sales,New Order,High,Completed,Data Error,2026-01-02 18:00:00,2026-01-03 16:00:00,22.0,True,Very Slow
+10023,Verification,New Order,High,Completed,Missing Document,2026-01-02 20:00:00,2026-01-03 05:00:00,9.0,True,Slow
+10024,Customer Support,Document Review,High,Cancelled,Payment Issue,2026-01-02 22:00:00,2026-01-03 22:00:00,24.0,True,Very Slow
+10025,Customer Support,New Order,High,Completed,Payment Issue,2026-01-03 00:00:00,2026-01-04 00:00:00,24.0,True,Very Slow
+10026,Verification,Payment Verification,High,Cancelled,Payment Issue,2026-01-03 02:00:00,2026-01-03 03:00:00,1.0,True,Fast
+10027,Verification,Order Processing,Medium,Completed,Missing Document,2026-01-03 04:00:00,2026-01-04 02:00:00,22.0,True,Very Slow
+10028,Verification,Document Review,Medium,Completed,Payment Issue,2026-01-03 06:00:00,2026-01-03 22:00:00,16.0,True,Slow
+10029,Customer Support,New Order,Medium,Pending,Data Error,2026-01-03 08:00:00,2026-01-03 17:00:00,9.0,True,Slow
+10030,Customer Support,Payment Verification,Medium,Cancelled,No Exception,2026-01-03 10:00:00,2026-01-04 05:00:00,19.0,False,Very Slow
+10031,Sales,Payment Verification,High,Completed,Data Error,2026-01-03 12:00:00,2026-01-04 00:00:00,12.0,True,Slow
+10032,Sales,New Order,High,Cancelled,Data Error,2026-01-03 14:00:00,2026-01-04 09:00:00,19.0,True,Very Slow
+10033,Customer Support,Order Processing,High,Pending,No Exception,2026-01-03 16:00:00,2026-01-04 14:00:00,22.0,False,Very Slow
+10034,Verification,New Order,Low,Pending,Data Error,2026-01-03 18:00:00,2026-01-04 03:00:00,9.0,True,Slow
+10035,Verification,Document Review,Medium,Cancelled,Missing Document,2026-01-03 20:00:00,2026-01-04 03:00:00,7.0,True,Normal
+10036,Sales,New Order,Medium,Pending,No Exception,2026-01-03 22:00:00,2026-01-04 12:00:00,14.0,False,Slow
+10037,Customer Support,Payment Verification,High,Delayed,Data Error,2026-01-04 00:00:00,2026-01-04 19:00:00,19.0,True,Very Slow
+10038,Sales,New Order,Medium,Delayed,System Issue,2026-01-04 02:00:00,2026-01-04 21:00:00,19.0,True,Very Slow
+10039,Sales,Order Processing,Medium,Pending,Data Error,2026-01-04 04:00:00,2026-01-04 06:00:00,2.0,True,Fast
+10040,Fulfilment,Customer Query,High,Delayed,Missing Document,2026-01-04 06:00:00,2026-01-04 15:00:00,9.0,True,Slow
+10041,Fulfilment,New Order,Low,Completed,Payment Issue,2026-01-04 08:00:00,2026-01-04 21:00:00,13.0,True,Slow
+10042,Fulfilment,Order Processing,Low,Cancelled,Data Error,2026-01-04 10:00:00,2026-01-05 01:00:00,15.0,True,Slow
+10043,Verification,Order Processing,Low,Completed,Payment Issue,2026-01-04 12:00:00,2026-01-04 15:00:00,3.0,True,Fast
+10044,Customer Support,Payment Verification,High,Cancelled,System Issue,2026-01-04 14:00:00,2026-01-05 01:00:00,11.0,True,Slow
+10045,Customer Support,Order Processing,Medium,Pending,Data Error,2026-01-04 16:00:00,2026-01-05 13:00:00,21.0,True,Very Slow
+10046,Customer Support,Order Processing,High,Completed,No Exception,2026-01-04 18:00:00,2026-01-05 08:00:00,14.0,False,Slow
+10047,Customer Support,Order Processing,High,Pending,Payment Issue,2026-01-04 20:00:00,2026-01-05 04:00:00,8.0,True,Normal
+10048,Fulfilment,Order Processing,Medium,Pending,System Issue,2026-01-04 22:00:00,2026-01-05 16:00:00,18.0,True,Very Slow
+10049,Verification,Document Review,Low,Cancelled,No Exception,2026-01-05 00:00:00,2026-01-05 19:00:00,19.0,False,Very Slow
+10050,Verification,Document Review,Low,Cancelled,No Exception,2026-01-05 02:00:00,2026-01-05 18:00:00,16.0,False,Slow
+10051,Fulfilment,Payment Verification,High,Cancelled,No Exception,2026-01-05 04:00:00,2026-01-05 06:00:00,2.0,False,Fast
+10052,Verification,New Order,Low,Completed,No Exception,2026-01-05 06:00:00,2026-01-05 14:00:00,8.0,False,Normal
+10053,Fulfilment,Order Processing,High,Delayed,Data Error,2026-01-05 08:00:00,2026-01-06 06:00:00,22.0,True,Very Slow
+10054,Customer Support,New Order,High,Cancelled,Data Error,2026-01-05 10:00:00,2026-01-05 16:00:00,6.0,True,Normal
+10055,Fulfilment,New Order,Medium,Cancelled,Data Error,2026-01-05 12:00:00,2026-01-06 00:00:00,12.0,True,Slow
+10056,Customer Support,Payment Verification,Medium,Completed,System Issue,2026-01-05 14:00:00,2026-01-06 05:00:00,15.0,True,Slow
+10057,Customer Support,Order Processing,Medium,Cancelled,System Issue,2026-01-05 16:00:00,2026-01-06 00:00:00,8.0,True,Normal
+10058,Sales,Order Processing,High,Completed,System Issue,2026-01-05 18:00:00,2026-01-05 22:00:00,4.0,True,Fast
+10059,Fulfilment,Customer Query,Medium,Pending,Missing Document,2026-01-05 20:00:00,2026-01-06 11:00:00,15.0,True,Slow
+10060,Sales,New Order,Low,Cancelled,System Issue,2026-01-05 22:00:00,2026-01-06 18:00:00,20.0,True,Very Slow
+10061,Fulfilment,New Order,Low,Cancelled,Data Error,2026-01-06 00:00:00,2026-01-06 17:00:00,17.0,True,Very Slow
+10062,Fulfilment,Document Review,High,Pending,Data Error,2026-01-06 02:00:00,2026-01-06 15:00:00,13.0,True,Slow
+10063,Sales,Customer Query,High,Pending,Missing Document,2026-01-06 04:00:00,2026-01-06 22:00:00,18.0,True,Very Slow
+10064,Sales,Document Review,Medium,Pending,Missing Document,2026-01-06 06:00:00,2026-01-06 08:00:00,2.0,True,Fast
+10065,Fulfilment,Document Review,High,Cancelled,System Issue,2026-01-06 08:00:00,2026-01-06 21:00:00,13.0,True,Slow
+10066,Verification,Document Review,High,Delayed,Payment Issue,2026-01-06 10:00:00,2026-01-06 23:00:00,13.0,True,Slow
+10067,Customer Support,Payment Verification,Low,Delayed,Missing Document,2026-01-06 12:00:00,2026-01-07 10:00:00,22.0,True,Very Slow
+10068,Sales,Payment Verification,Low,Delayed,No Exception,2026-01-06 14:00:00,2026-01-07 05:00:00,15.0,False,Slow
+10069,Customer Support,Document Review,Medium,Cancelled,Data Error,2026-01-06 16:00:00,2026-01-07 12:00:00,20.0,True,Very Slow
+10070,Verification,Customer Query,High,Pending,No Exception,2026-01-06 18:00:00,2026-01-07 04:00:00,10.0,False,Slow
+10071,Verification,New Order,High,Cancelled,Data Error,2026-01-06 20:00:00,2026-01-06 23:00:00,3.0,True,Fast
+10072,Verification,Customer Query,Low,Pending,Data Error,2026-01-06 22:00:00,2026-01-07 17:00:00,19.0,True,Very Slow
+10073,Sales,Order Processing,High,Cancelled,Missing Document,2026-01-07 00:00:00,2026-01-07 03:00:00,3.0,True,Fast
+10074,Verification,Payment Verification,Low,Cancelled,Missing Document,2026-01-07 02:00:00,2026-01-08 00:00:00,22.0,True,Very Slow
+10075,Sales,New Order,Medium,Pending,No Exception,2026-01-07 04:00:00,2026-01-07 18:00:00,14.0,False,Slow
+10076,Verification,New Order,Low,Delayed,Data Error,2026-01-07 06:00:00,2026-01-07 14:00:00,8.0,True,Normal
+10077,Customer Support,Order Processing,High,Pending,No Exception,2026-01-07 08:00:00,2026-01-08 07:00:00,23.0,False,Very Slow
+10078,Customer Support,Order Processing,Medium,Completed,Payment Issue,2026-01-07 10:00:00,2026-01-07 14:00:00,4.0,True,Fast
+10079,Fulfilment,Document Review,Low,Completed,No Exception,2026-01-07 12:00:00,2026-01-08 08:00:00,20.0,False,Very Slow
+10080,Customer Support,Payment Verification,Low,Pending,System Issue,2026-01-07 14:00:00,2026-01-08 01:00:00,11.0,True,Slow
+10081,Fulfilment,Payment Verification,Medium,Cancelled,No Exception,2026-01-07 16:00:00,2026-01-08 03:00:00,11.0,False,Slow
+10082,Customer Support,Customer Query,Medium,Completed,System Issue,2026-01-07 18:00:00,2026-01-08 05:00:00,11.0,True,Slow
+10083,Sales,Document Review,Low,Completed,System Issue,2026-01-07 20:00:00,2026-01-07 22:00:00,2.0,True,Fast
+10084,Customer Support,Document Review,High,Cancelled,System Issue,2026-01-07 22:00:00,2026-01-08 15:00:00,17.0,True,Very Slow
+10085,Fulfilment,Document Review,Low,Cancelled,Payment Issue,2026-01-08 00:00:00,2026-01-08 09:00:00,9.0,True,Slow
+10086,Fulfilment,Document Review,Medium,Delayed,No Exception,2026-01-08 02:00:00,2026-01-08 04:00:00,2.0,False,Fast
+10087,Verification,Payment Verification,Low,Cancelled,No Exception,2026-01-08 04:00:00,2026-01-09 04:00:00,24.0,False,Very Slow
+10088,Sales,Payment Verification,Medium,Pending,Payment Issue,2026-01-08 06:00:00,2026-01-08 21:00:00,15.0,True,Slow
+10089,Customer Support,Document Review,Medium,Pending,Data Error,2026-01-08 08:00:00,2026-01-09 00:00:00,16.0,True,Slow
+10090,Verification,Customer Query,High,Delayed,Missing Document,2026-01-08 10:00:00,2026-01-08 14:00:00,4.0,True,Fast
+10091,Customer Support,New Order,Medium,Completed,No Exception,2026-01-08 12:00:00,2026-01-08 20:00:00,8.0,False,Normal
+10092,Customer Support,New Order,Medium,Completed,Missing Document,2026-01-08 14:00:00,2026-01-08 23:00:00,9.0,True,Slow
+10093,Verification,Customer Query,High,Cancelled,Payment Issue,2026-01-08 16:00:00,2026-01-08 21:00:00,5.0,True,Normal
+10094,Verification,Document Review,Medium,Pending,Data Error,2026-01-08 18:00:00,2026-01-09 10:00:00,16.0,True,Slow
+10095,Verification,Payment Verification,High,Completed,Data Error,2026-01-08 20:00:00,2026-01-09 09:00:00,13.0,True,Slow
+10096,Verification,New Order,High,Delayed,Data Error,2026-01-08 22:00:00,2026-01-09 05:00:00,7.0,True,Normal
+10097,Verification,Order Processing,Medium,Delayed,Payment Issue,2026-01-09 00:00:00,2026-01-09 20:00:00,20.0,True,Very Slow
+10098,Customer Support,Order Processing,Medium,Pending,System Issue,2026-01-09 02:00:00,2026-01-09 19:00:00,17.0,True,Very Slow
+10099,Verification,Customer Query,Low,Delayed,System Issue,2026-01-09 04:00:00,2026-01-09 07:00:00,3.0,True,Fast
+10100,Sales,Document Review,High,Delayed,Missing Document,2026-01-09 06:00:00,2026-01-09 11:00:00,5.0,True,Normal
+10101,Fulfilment,New Order,Low,Pending,System Issue,2026-01-09 08:00:00,2026-01-10 03:00:00,19.0,True,Very Slow
+10102,Verification,Document Review,Medium,Cancelled,System Issue,2026-01-09 10:00:00,2026-01-09 22:00:00,12.0,True,Slow
+10103,Verification,New Order,Low,Cancelled,Data Error,2026-01-09 12:00:00,2026-01-09 19:00:00,7.0,True,Normal
+10104,Customer Support,Customer Query,High,Delayed,Data Error,2026-01-09 14:00:00,2026-01-09 23:00:00,9.0,True,Slow
+10105,Verification,Customer Query,Low,Cancelled,Missing Document,2026-01-09 16:00:00,2026-01-09 22:00:00,6.0,True,Normal
+10106,Verification,Order Processing,High,Cancelled,No Exception,2026-01-09 18:00:00,2026-01-10 11:00:00,17.0,False,Very Slow
+10107,Verification,Document Review,Medium,Delayed,Missing Document,2026-01-09 20:00:00,2026-01-10 12:00:00,16.0,True,Slow
+10108,Customer Support,Order Processing,Medium,Cancelled,Missing Document,2026-01-09 22:00:00,2026-01-10 21:00:00,23.0,True,Very Slow
+10109,Verification,Document Review,High,Delayed,Payment Issue,2026-01-10 00:00:00,2026-01-10 03:00:00,3.0,True,Fast
+10110,Fulfilment,Order Processing,Medium,Completed,Payment Issue,2026-01-10 02:00:00,2026-01-10 23:00:00,21.0,True,Very Slow
+10111,Customer Support,Payment Verification,Medium,Pending,Missing Document,2026-01-10 04:00:00,2026-01-10 08:00:00,4.0,True,Fast
+10112,Fulfilment,Payment Verification,Medium,Pending,Missing Document,2026-01-10 06:00:00,2026-01-10 16:00:00,10.0,True,Slow
+10113,Customer Support,Payment Verification,Medium,Cancelled,Missing Document,2026-01-10 08:00:00,2026-01-10 13:00:00,5.0,True,Normal
+10114,Verification,Payment Verification,High,Cancelled,System Issue,2026-01-10 10:00:00,2026-01-11 07:00:00,21.0,True,Very Slow
+10115,Fulfilment,New Order,Low,Cancelled,Payment Issue,2026-01-10 12:00:00,2026-01-11 10:00:00,22.0,True,Very Slow
+10116,Customer Support,Payment Verification,Low,Pending,Missing Document,2026-01-10 14:00:00,2026-01-11 00:00:00,10.0,True,Slow
+10117,Sales,Customer Query,Medium,Completed,Data Error,2026-01-10 16:00:00,2026-01-11 04:00:00,12.0,True,Slow
+10118,Verification,Customer Query,Low,Completed,Data Error,2026-01-10 18:00:00,2026-01-11 04:00:00,10.0,True,Slow
+10119,Customer Support,New Order,Low,Pending,System Issue,2026-01-10 20:00:00,2026-01-11 09:00:00,13.0,True,Slow
+10120,Sales,Payment Verification,Medium,Completed,System Issue,2026-01-10 22:00:00,2026-01-11 09:00:00,11.0,True,Slow
+10121,Customer Support,Payment Verification,Medium,Pending,No Exception,2026-01-11 00:00:00,2026-01-11 22:00:00,22.0,False,Very Slow
+10122,Sales,Payment Verification,Low,Completed,No Exception,2026-01-11 02:00:00,2026-01-11 18:00:00,16.0,False,Slow
+10123,Verification,Order Processing,High,Delayed,No Exception,2026-01-11 04:00:00,2026-01-11 12:00:00,8.0,False,Normal
+10124,Fulfilment,Document Review,Medium,Delayed,System Issue,2026-01-11 06:00:00,2026-01-11 14:00:00,8.0,True,Normal
+10125,Sales,Order Processing,High,Pending,System Issue,2026-01-11 08:00:00,2026-01-11 16:00:00,8.0,True,Normal
+10126,Customer Support,Document Review,Low,Completed,System Issue,2026-01-11 10:00:00,2026-01-11 23:00:00,13.0,True,Slow
+10127,Verification,Payment Verification,Medium,Cancelled,Data Error,2026-01-11 12:00:00,2026-01-11 14:00:00,2.0,True,Fast
+10128,Sales,Payment Verification,High,Completed,System Issue,2026-01-11 14:00:00,2026-01-12 02:00:00,12.0,True,Slow
+10129,Customer Support,Order Processing,Medium,Delayed,Data Error,2026-01-11 16:00:00,2026-01-12 02:00:00,10.0,True,Slow
+10130,Customer Support,Order Processing,Low,Delayed,No Exception,2026-01-11 18:00:00,2026-01-12 06:00:00,12.0,False,Slow
+10131,Customer Support,Document Review,High,Completed,No Exception,2026-01-11 20:00:00,2026-01-12 07:00:00,11.0,False,Slow
+10132,Sales,Customer Query,Low,Completed,No Exception,2026-01-11 22:00:00,2026-01-12 13:00:00,15.0,False,Slow
+10133,Sales,Document Review,Low,Cancelled,Missing Document,2026-01-12 00:00:00,2026-01-12 16:00:00,16.0,True,Slow
+10134,Sales,Order Processing,Medium,Cancelled,Missing Document,2026-01-12 02:00:00,2026-01-12 19:00:00,17.0,True,Very Slow
+10135,Fulfilment,Order Processing,High,Completed,Payment Issue,2026-01-12 04:00:00,2026-01-12 06:00:00,2.0,True,Fast
+10136,Sales,New Order,Low,Completed,Payment Issue,2026-01-12 06:00:00,2026-01-13 00:00:00,18.0,True,Very Slow
+10137,Sales,Order Processing,Low,Completed,Payment Issue,2026-01-12 08:00:00,2026-01-12 20:00:00,12.0,True,Slow
+10138,Sales,New Order,High,Completed,Missing Document,2026-01-12 10:00:00,2026-01-13 05:00:00,19.0,True,Very Slow
+10139,Fulfilment,Customer Query,Low,Pending,Missing Document,2026-01-12 12:00:00,2026-01-13 11:00:00,23.0,True,Very Slow
+10140,Sales,Document Review,Low,Completed,Payment Issue,2026-01-12 14:00:00,2026-01-13 08:00:00,18.0,True,Very Slow
+10141,Customer Support,Document Review,High,Cancelled,Payment Issue,2026-01-12 16:00:00,2026-01-13 09:00:00,17.0,True,Very Slow
+10142,Sales,New Order,High,Delayed,System Issue,2026-01-12 18:00:00,2026-01-13 00:00:00,6.0,True,Normal
+10143,Customer Support,Document Review,High,Pending,Payment Issue,2026-01-12 20:00:00,2026-01-13 11:00:00,15.0,True,Slow
+10144,Customer Support,Order Processing,High,Completed,System Issue,2026-01-12 22:00:00,2026-01-13 01:00:00,3.0,True,Fast
+10145,Customer Support,Payment Verification,Medium,Delayed,Data Error,2026-01-13 00:00:00,2026-01-13 06:00:00,6.0,True,Normal
+10146,Fulfilment,New Order,High,Pending,Missing Document,2026-01-13 02:00:00,2026-01-13 05:00:00,3.0,True,Fast
+10147,Fulfilment,Document Review,Medium,Delayed,Payment Issue,2026-01-13 04:00:00,2026-01-13 05:00:00,1.0,True,Fast
+10148,Fulfilment,New Order,Medium,Completed,Missing Document,2026-01-13 06:00:00,2026-01-13 19:00:00,13.0,True,Slow
+10149,Sales,New Order,Medium,Completed,Missing Document,2026-01-13 08:00:00,2026-01-14 05:00:00,21.0,True,Very Slow
+10150,Customer Support,Payment Verification,Low,Cancelled,Missing Document,2026-01-13 10:00:00,2026-01-14 00:00:00,14.0,True,Slow
+10151,Fulfilment,Order Processing,Medium,Completed,Data Error,2026-01-13 12:00:00,2026-01-14 01:00:00,13.0,True,Slow
+10152,Fulfilment,New Order,Medium,Completed,No Exception,2026-01-13 14:00:00,2026-01-13 18:00:00,4.0,False,Fast
+10153,Sales,Document Review,Low,Pending,Payment Issue,2026-01-13 16:00:00,2026-01-13 23:00:00,7.0,True,Normal
+10154,Fulfilment,Customer Query,Low,Cancelled,No Exception,2026-01-13 18:00:00,2026-01-14 16:00:00,22.0,False,Very Slow
+10155,Sales,New Order,Low,Pending,No Exception,2026-01-13 20:00:00,2026-01-14 06:00:00,10.0,False,Slow
+10156,Verification,New Order,High,Delayed,No Exception,2026-01-13 22:00:00,2026-01-14 05:00:00,7.0,False,Normal
+10157,Fulfilment,Payment Verification,Low,Completed,Missing Document,2026-01-14 00:00:00,2026-01-14 21:00:00,21.0,True,Very Slow
+10158,Verification,Order Processing,Low,Delayed,System Issue,2026-01-14 02:00:00,2026-01-14 17:00:00,15.0,True,Slow
+10159,Sales,Customer Query,Medium,Pending,Missing Document,2026-01-14 04:00:00,2026-01-14 19:00:00,15.0,True,Slow
+10160,Customer Support,Document Review,Low,Completed,Missing Document,2026-01-14 06:00:00,2026-01-14 10:00:00,4.0,True,Fast
+10161,Fulfilment,Customer Query,High,Completed,No Exception,2026-01-14 08:00:00,2026-01-15 07:00:00,23.0,False,Very Slow
+10162,Sales,Document Review,Low,Pending,Missing Document,2026-01-14 10:00:00,2026-01-15 09:00:00,23.0,True,Very Slow
+10163,Customer Support,Order Processing,High,Pending,No Exception,2026-01-14 12:00:00,2026-01-14 18:00:00,6.0,False,Normal
+10164,Customer Support,Document Review,Low,Pending,System Issue,2026-01-14 14:00:00,2026-01-15 14:00:00,24.0,True,Very Slow
+10165,Verification,Payment Verification,Low,Pending,Payment Issue,2026-01-14 16:00:00,2026-01-15 12:00:00,20.0,True,Very Slow
+10166,Sales,Payment Verification,Low,Pending,No Exception,2026-01-14 18:00:00,2026-01-14 23:00:00,5.0,False,Normal
+10167,Customer Support,Payment Verification,Low,Completed,System Issue,2026-01-14 20:00:00,2026-01-15 16:00:00,20.0,True,Very Slow
+10168,Fulfilment,Payment Verification,High,Pending,Payment Issue,2026-01-14 22:00:00,2026-01-15 10:00:00,12.0,True,Slow
+10169,Fulfilment,Customer Query,High,Completed,Data Error,2026-01-15 00:00:00,2026-01-15 01:00:00,1.0,True,Fast
+10170,Verification,Order Processing,Medium,Completed,No Exception,2026-01-15 02:00:00,2026-01-15 10:00:00,8.0,False,Normal
+10171,Customer Support,Document Review,High,Pending,No Exception,2026-01-15 04:00:00,2026-01-15 05:00:00,1.0,False,Fast
+10172,Sales,Document Review,Low,Pending,Data Error,2026-01-15 06:00:00,2026-01-15 11:00:00,5.0,True,Normal
+10173,Fulfilment,Payment Verification,Medium,Cancelled,Data Error,2026-01-15 08:00:00,2026-01-16 06:00:00,22.0,True,Very Slow
+10174,Customer Support,Payment Verification,Medium,Completed,No Exception,2026-01-15 10:00:00,2026-01-15 16:00:00,6.0,False,Normal
+10175,Customer Support,New Order,Medium,Pending,Data Error,2026-01-15 12:00:00,2026-01-16 09:00:00,21.0,True,Very Slow
+10176,Verification,Order Processing,Low,Pending,Missing Document,2026-01-15 14:00:00,2026-01-15 17:00:00,3.0,True,Fast
+10177,Fulfilment,Customer Query,High,Pending,Payment Issue,2026-01-15 16:00:00,2026-01-16 07:00:00,15.0,True,Slow
+10178,Fulfilment,Document Review,Low,Cancelled,Payment Issue,2026-01-15 18:00:00,2026-01-15 23:00:00,5.0,True,Normal
+10179,Sales,New Order,Medium,Cancelled,Payment Issue,2026-01-15 20:00:00,2026-01-16 20:00:00,24.0,True,Very Slow
+10180,Fulfilment,New Order,Low,Delayed,Missing Document,2026-01-15 22:00:00,2026-01-16 12:00:00,14.0,True,Slow
+10181,Sales,Document Review,Low,Completed,Data Error,2026-01-16 00:00:00,2026-01-16 18:00:00,18.0,True,Very Slow
+10182,Fulfilment,Customer Query,High,Delayed,System Issue,2026-01-16 02:00:00,2026-01-16 18:00:00,16.0,True,Slow
+10183,Verification,New Order,High,Pending,Data Error,2026-01-16 04:00:00,2026-01-16 10:00:00,6.0,True,Normal
+10184,Fulfilment,New Order,Medium,Cancelled,No Exception,2026-01-16 06:00:00,2026-01-17 06:00:00,24.0,False,Very Slow
+10185,Sales,Order Processing,Low,Cancelled,Payment Issue,2026-01-16 08:00:00,2026-01-16 22:00:00,14.0,True,Slow
+10186,Sales,Customer Query,Low,Delayed,Data Error,2026-01-16 10:00:00,2026-01-17 10:00:00,24.0,True,Very Slow
+10187,Verification,New Order,High,Cancelled,System Issue,2026-01-16 12:00:00,2026-01-16 20:00:00,8.0,True,Normal
+10188,Fulfilment,Customer Query,Low,Pending,No Exception,2026-01-16 14:00:00,2026-01-16 21:00:00,7.0,False,Normal
+10189,Fulfilment,Document Review,Low,Cancelled,Missing Document,2026-01-16 16:00:00,2026-01-17 00:00:00,8.0,True,Normal
+10190,Verification,Payment Verification,Low,Delayed,Missing Document,2026-01-16 18:00:00,2026-01-17 07:00:00,13.0,True,Slow
+10191,Fulfilment,New Order,High,Pending,System Issue,2026-01-16 20:00:00,2026-01-17 02:00:00,6.0,True,Normal
+10192,Fulfilment,Order Processing,Medium,Delayed,No Exception,2026-01-16 22:00:00,2026-01-17 16:00:00,18.0,False,Very Slow
+10193,Sales,Document Review,Medium,Cancelled,Payment Issue,2026-01-17 00:00:00,2026-01-17 02:00:00,2.0,True,Fast
+10194,Fulfilment,Customer Query,Low,Delayed,Data Error,2026-01-17 02:00:00,2026-01-17 10:00:00,8.0,True,Normal
+10195,Fulfilment,Document Review,Medium,Delayed,No Exception,2026-01-17 04:00:00,2026-01-17 15:00:00,11.0,False,Slow
+10196,Verification,New Order,High,Completed,Missing Document,2026-01-17 06:00:00,2026-01-17 07:00:00,1.0,True,Fast
+10197,Verification,Customer Query,High,Cancelled,System Issue,2026-01-17 08:00:00,2026-01-18 06:00:00,22.0,True,Very Slow
+10198,Customer Support,Payment Verification,Medium,Cancelled,System Issue,2026-01-17 10:00:00,2026-01-17 16:00:00,6.0,True,Normal
+10199,Sales,Document Review,Medium,Delayed,Data Error,2026-01-17 12:00:00,2026-01-18 04:00:00,16.0,True,Slow
+10200,Fulfilment,New Order,Low,Completed,System Issue,2026-01-17 14:00:00,2026-01-18 10:00:00,20.0,True,Very Slow
+10201,Fulfilment,Order Processing,Medium,Cancelled,System Issue,2026-01-17 16:00:00,2026-01-18 04:00:00,12.0,True,Slow
+10202,Customer Support,Customer Query,Low,Pending,No Exception,2026-01-17 18:00:00,2026-01-18 05:00:00,11.0,False,Slow
+10203,Fulfilment,Document Review,Low,Delayed,Payment Issue,2026-01-17 20:00:00,2026-01-18 06:00:00,10.0,True,Slow
+10204,Sales,Document Review,High,Cancelled,Data Error,2026-01-17 22:00:00,2026-01-18 01:00:00,3.0,True,Fast
+10205,Customer Support,Payment Verification,High,Pending,No Exception,2026-01-18 00:00:00,2026-01-18 13:00:00,13.0,False,Slow
+10206,Sales,Payment Verification,High,Cancelled,Payment Issue,2026-01-18 02:00:00,2026-01-18 05:00:00,3.0,True,Fast
+10207,Customer Support,Order Processing,High,Pending,No Exception,2026-01-18 04:00:00,2026-01-18 19:00:00,15.0,False,Slow
+10208,Customer Support,Order Processing,Medium,Delayed,No Exception,2026-01-18 06:00:00,2026-01-18 22:00:00,16.0,False,Slow
+10209,Verification,New Order,High,Cancelled,System Issue,2026-01-18 08:00:00,2026-01-18 21:00:00,13.0,True,Slow
+10210,Sales,New Order,Medium,Cancelled,Payment Issue,2026-01-18 10:00:00,2026-01-19 03:00:00,17.0,True,Very Slow
+10211,Fulfilment,Order Processing,High,Completed,Data Error,2026-01-18 12:00:00,2026-01-18 15:00:00,3.0,True,Fast
+10212,Fulfilment,Order Processing,Medium,Delayed,Data Error,2026-01-18 14:00:00,2026-01-19 10:00:00,20.0,True,Very Slow
+10213,Sales,Customer Query,Low,Pending,Payment Issue,2026-01-18 16:00:00,2026-01-19 03:00:00,11.0,True,Slow
+10214,Fulfilment,Payment Verification,Medium,Cancelled,System Issue,2026-01-18 18:00:00,2026-01-19 15:00:00,21.0,True,Very Slow
+10215,Fulfilment,New Order,Medium,Cancelled,Missing Document,2026-01-18 20:00:00,2026-01-19 15:00:00,19.0,True,Very Slow
+10216,Sales,Payment Verification,High,Pending,No Exception,2026-01-18 22:00:00,2026-01-19 20:00:00,22.0,False,Very Slow
+10217,Customer Support,Payment Verification,Medium,Delayed,System Issue,2026-01-19 00:00:00,2026-01-19 11:00:00,11.0,True,Slow
+10218,Sales,Order Processing,Low,Completed,Payment Issue,2026-01-19 02:00:00,2026-01-19 18:00:00,16.0,True,Slow
+10219,Customer Support,Customer Query,Low,Completed,No Exception,2026-01-19 04:00:00,2026-01-20 01:00:00,21.0,False,Very Slow
+10220,Fulfilment,Document Review,High,Cancelled,Data Error,2026-01-19 06:00:00,2026-01-19 09:00:00,3.0,True,Fast
+10221,Fulfilment,Customer Query,Low,Pending,Missing Document,2026-01-19 08:00:00,2026-01-20 06:00:00,22.0,True,Very Slow
+10222,Fulfilment,Customer Query,Medium,Cancelled,Data Error,2026-01-19 10:00:00,2026-01-19 16:00:00,6.0,True,Normal
+10223,Verification,Payment Verification,Low,Pending,Payment Issue,2026-01-19 12:00:00,2026-01-20 02:00:00,14.0,True,Slow
+10224,Customer Support,Customer Query,High,Completed,No Exception,2026-01-19 14:00:00,2026-01-20 14:00:00,24.0,False,Very Slow
+10225,Verification,New Order,Medium,Delayed,Payment Issue,2026-01-19 16:00:00,2026-01-20 10:00:00,18.0,True,Very Slow
+10226,Verification,Payment Verification,High,Pending,No Exception,2026-01-19 18:00:00,2026-01-20 11:00:00,17.0,False,Very Slow
+10227,Sales,New Order,Medium,Completed,System Issue,2026-01-19 20:00:00,2026-01-20 00:00:00,4.0,True,Fast
+10228,Verification,Document Review,Low,Cancelled,Missing Document,2026-01-19 22:00:00,2026-01-20 21:00:00,23.0,True,Very Slow
+10229,Sales,Payment Verification,High,Pending,System Issue,2026-01-20 00:00:00,2026-01-20 15:00:00,15.0,True,Slow
+10230,Sales,Document Review,High,Delayed,System Issue,2026-01-20 02:00:00,2026-01-20 13:00:00,11.0,True,Slow
+10231,Verification,Payment Verification,Medium,Cancelled,Payment Issue,2026-01-20 04:00:00,2026-01-20 07:00:00,3.0,True,Fast
+10232,Customer Support,Order Processing,High,Cancelled,Missing Document,2026-01-20 06:00:00,2026-01-20 09:00:00,3.0,True,Fast
+10233,Customer Support,Customer Query,Medium,Completed,No Exception,2026-01-20 08:00:00,2026-01-21 00:00:00,16.0,False,Slow
+10234,Customer Support,Order Processing,Medium,Pending,No Exception,2026-01-20 10:00:00,2026-01-20 15:00:00,5.0,False,Normal
+10235,Customer Support,Document Review,Medium,Cancelled,Data Error,2026-01-20 12:00:00,2026-01-21 09:00:00,21.0,True,Very Slow
+10236,Customer Support,Customer Query,Medium,Delayed,No Exception,2026-01-20 14:00:00,2026-01-21 00:00:00,10.0,False,Slow
+10237,Verification,Payment Verification,Low,Pending,Payment Issue,2026-01-20 16:00:00,2026-01-21 11:00:00,19.0,True,Very Slow
+10238,Verification,Customer Query,Medium,Delayed,System Issue,2026-01-20 18:00:00,2026-01-20 22:00:00,4.0,True,Fast
+10239,Fulfilment,New Order,High,Cancelled,System Issue,2026-01-20 20:00:00,2026-01-21 15:00:00,19.0,True,Very Slow
+10240,Customer Support,Customer Query,Low,Delayed,System Issue,2026-01-20 22:00:00,2026-01-21 09:00:00,11.0,True,Slow
+10241,Verification,New Order,High,Completed,Missing Document,2026-01-21 00:00:00,2026-01-21 02:00:00,2.0,True,Fast
+10242,Fulfilment,Customer Query,Low,Delayed,No Exception,2026-01-21 02:00:00,2026-01-21 12:00:00,10.0,False,Slow
+10243,Customer Support,New Order,Medium,Pending,Payment Issue,2026-01-21 04:00:00,2026-01-21 15:00:00,11.0,True,Slow
+10244,Sales,Document Review,Low,Delayed,Missing Document,2026-01-21 06:00:00,2026-01-22 02:00:00,20.0,True,Very Slow
+10245,Fulfilment,Order Processing,Low,Delayed,Data Error,2026-01-21 08:00:00,2026-01-22 00:00:00,16.0,True,Slow
+10246,Verification,Payment Verification,High,Completed,Payment Issue,2026-01-21 10:00:00,2026-01-22 05:00:00,19.0,True,Very Slow
+10247,Sales,Customer Query,High,Delayed,Payment Issue,2026-01-21 12:00:00,2026-01-22 11:00:00,23.0,True,Very Slow
+10248,Sales,Order Processing,Medium,Delayed,Payment Issue,2026-01-21 14:00:00,2026-01-22 14:00:00,24.0,True,Very Slow
+10249,Sales,Payment Verification,Low,Cancelled,System Issue,2026-01-21 16:00:00,2026-01-22 03:00:00,11.0,True,Slow
+10250,Fulfilment,Payment Verification,Low,Cancelled,Payment Issue,2026-01-21 18:00:00,2026-01-22 08:00:00,14.0,True,Slow
+10251,Verification,New Order,Low,Pending,No Exception,2026-01-21 20:00:00,2026-01-21 22:00:00,2.0,False,Fast
+10252,Sales,Document Review,Medium,Cancelled,Payment Issue,2026-01-21 22:00:00,2026-01-22 21:00:00,23.0,True,Very Slow
+10253,Customer Support,Document Review,Medium,Cancelled,System Issue,2026-01-22 00:00:00,2026-01-22 05:00:00,5.0,True,Normal
+10254,Sales,Order Processing,Medium,Cancelled,Payment Issue,2026-01-22 02:00:00,2026-01-22 07:00:00,5.0,True,Normal
+10255,Sales,Document Review,Medium,Cancelled,Data Error,2026-01-22 04:00:00,2026-01-22 23:00:00,19.0,True,Very Slow
+10256,Fulfilment,Customer Query,Medium,Completed,Data Error,2026-01-22 06:00:00,2026-01-23 03:00:00,21.0,True,Very Slow
+10257,Fulfilment,Document Review,High,Cancelled,System Issue,2026-01-22 08:00:00,2026-01-22 20:00:00,12.0,True,Slow
+10258,Verification,Order Processing,Low,Completed,No Exception,2026-01-22 10:00:00,2026-01-23 04:00:00,18.0,False,Very Slow
+10259,Customer Support,Document Review,Low,Completed,No Exception,2026-01-22 12:00:00,2026-01-22 16:00:00,4.0,False,Fast
+10260,Fulfilment,Customer Query,Low,Cancelled,Missing Document,2026-01-22 14:00:00,2026-01-23 12:00:00,22.0,True,Very Slow
+10261,Sales,New Order,Low,Delayed,System Issue,2026-01-22 16:00:00,2026-01-23 09:00:00,17.0,True,Very Slow
+10262,Verification,Order Processing,Low,Completed,Payment Issue,2026-01-22 18:00:00,2026-01-23 04:00:00,10.0,True,Slow
+10263,Sales,New Order,Low,Delayed,System Issue,2026-01-22 20:00:00,2026-01-23 16:00:00,20.0,True,Very Slow
+10264,Sales,New Order,Low,Delayed,Missing Document,2026-01-22 22:00:00,2026-01-23 04:00:00,6.0,True,Normal
+10265,Fulfilment,New Order,Low,Cancelled,System Issue,2026-01-23 00:00:00,2026-01-23 14:00:00,14.0,True,Slow
+10266,Verification,Payment Verification,High,Pending,System Issue,2026-01-23 02:00:00,2026-01-23 13:00:00,11.0,True,Slow
+10267,Customer Support,Payment Verification,Low,Cancelled,Missing Document,2026-01-23 04:00:00,2026-01-23 15:00:00,11.0,True,Slow
+10268,Customer Support,New Order,High,Pending,No Exception,2026-01-23 06:00:00,2026-01-24 00:00:00,18.0,False,Very Slow
+10269,Fulfilment,Order Processing,Medium,Pending,Payment Issue,2026-01-23 08:00:00,2026-01-24 07:00:00,23.0,True,Very Slow
+10270,Fulfilment,Customer Query,Low,Cancelled,Missing Document,2026-01-23 10:00:00,2026-01-24 08:00:00,22.0,True,Very Slow
+10271,Verification,Customer Query,Medium,Cancelled,Data Error,2026-01-23 12:00:00,2026-01-24 06:00:00,18.0,True,Very Slow
+10272,Customer Support,Document Review,Medium,Pending,No Exception,2026-01-23 14:00:00,2026-01-24 14:00:00,24.0,False,Very Slow
+10273,Customer Support,Order Processing,Medium,Cancelled,Data Error,2026-01-23 16:00:00,2026-01-24 15:00:00,23.0,True,Very Slow
+10274,Customer Support,Payment Verification,High,Pending,No Exception,2026-01-23 18:00:00,2026-01-24 05:00:00,11.0,False,Slow
+10275,Sales,New Order,Medium,Delayed,Payment Issue,2026-01-23 20:00:00,2026-01-24 17:00:00,21.0,True,Very Slow
+10276,Customer Support,Document Review,Medium,Cancelled,Payment Issue,2026-01-23 22:00:00,2026-01-24 10:00:00,12.0,True,Slow
+10277,Sales,Customer Query,Medium,Delayed,System Issue,2026-01-24 00:00:00,2026-01-24 05:00:00,5.0,True,Normal
+10278,Verification,Payment Verification,Low,Completed,Data Error,2026-01-24 02:00:00,2026-01-25 01:00:00,23.0,True,Very Slow
+10279,Sales,Payment Verification,Low,Delayed,No Exception,2026-01-24 04:00:00,2026-01-24 13:00:00,9.0,False,Slow
+10280,Verification,New Order,High,Delayed,Payment Issue,2026-01-24 06:00:00,2026-01-24 15:00:00,9.0,True,Slow
+10281,Customer Support,Customer Query,High,Pending,Missing Document,2026-01-24 08:00:00,2026-01-25 06:00:00,22.0,True,Very Slow
+10282,Customer Support,Order Processing,Low,Delayed,Payment Issue,2026-01-24 10:00:00,2026-01-24 20:00:00,10.0,True,Slow
+10283,Verification,Payment Verification,High,Cancelled,Missing Document,2026-01-24 12:00:00,2026-01-25 10:00:00,22.0,True,Very Slow
+10284,Fulfilment,New Order,Low,Pending,No Exception,2026-01-24 14:00:00,2026-01-25 09:00:00,19.0,False,Very Slow
+10285,Verification,Order Processing,Medium,Completed,Payment Issue,2026-01-24 16:00:00,2026-01-24 17:00:00,1.0,True,Fast
+10286,Fulfilment,Customer Query,Medium,Cancelled,Payment Issue,2026-01-24 18:00:00,2026-01-25 01:00:00,7.0,True,Normal
+10287,Sales,Payment Verification,High,Completed,No Exception,2026-01-24 20:00:00,2026-01-25 00:00:00,4.0,False,Fast
+10288,Sales,Order Processing,Low,Delayed,Payment Issue,2026-01-24 22:00:00,2026-01-24 23:00:00,1.0,True,Fast
+10289,Sales,Order Processing,Low,Cancelled,Missing Document,2026-01-25 00:00:00,2026-01-25 15:00:00,15.0,True,Slow
+10290,Customer Support,Order Processing,High,Cancelled,Payment Issue,2026-01-25 02:00:00,2026-01-25 10:00:00,8.0,True,Normal
+10291,Sales,Payment Verification,Low,Completed,Data Error,2026-01-25 04:00:00,2026-01-25 16:00:00,12.0,True,Slow
+10292,Fulfilment,Payment Verification,Medium,Cancelled,System Issue,2026-01-25 06:00:00,2026-01-26 04:00:00,22.0,True,Very Slow
+10293,Sales,Document Review,High,Cancelled,Missing Document,2026-01-25 08:00:00,2026-01-26 06:00:00,22.0,True,Very Slow
+10294,Verification,Customer Query,High,Cancelled,Data Error,2026-01-25 10:00:00,2026-01-26 04:00:00,18.0,True,Very Slow
+10295,Verification,New Order,Low,Delayed,No Exception,2026-01-25 12:00:00,2026-01-26 03:00:00,15.0,False,Slow
+10296,Customer Support,Order Processing,High,Completed,Missing Document,2026-01-25 14:00:00,2026-01-26 07:00:00,17.0,True,Very Slow
+10297,Verification,Document Review,Low,Cancelled,System Issue,2026-01-25 16:00:00,2026-01-26 06:00:00,14.0,True,Slow
+10298,Fulfilment,New Order,Low,Pending,System Issue,2026-01-25 18:00:00,2026-01-26 08:00:00,14.0,True,Slow
+10299,Sales,Document Review,Low,Pending,No Exception,2026-01-25 20:00:00,2026-01-26 14:00:00,18.0,False,Very Slow
+10300,Customer Support,Payment Verification,Low,Pending,No Exception,2026-01-25 22:00:00,2026-01-26 18:00:00,20.0,False,Very Slow
+10301,Sales,Order Processing,Low,Pending,Missing Document,2026-01-26 00:00:00,2026-01-26 18:00:00,18.0,True,Very Slow
+10302,Sales,New Order,High,Delayed,Payment Issue,2026-01-26 02:00:00,2026-01-26 18:00:00,16.0,True,Slow
+10303,Fulfilment,New Order,Medium,Cancelled,No Exception,2026-01-26 04:00:00,2026-01-26 05:00:00,1.0,False,Fast
+10304,Verification,New Order,Medium,Completed,Payment Issue,2026-01-26 06:00:00,2026-01-27 05:00:00,23.0,True,Very Slow
+10305,Verification,New Order,High,Cancelled,Data Error,2026-01-26 08:00:00,2026-01-26 19:00:00,11.0,True,Slow
+10306,Sales,New Order,High,Delayed,System Issue,2026-01-26 10:00:00,2026-01-27 01:00:00,15.0,True,Slow
+10307,Customer Support,Document Review,Medium,Pending,Payment Issue,2026-01-26 12:00:00,2026-01-27 00:00:00,12.0,True,Slow
+10308,Verification,Order Processing,Medium,Delayed,System Issue,2026-01-26 14:00:00,2026-01-26 22:00:00,8.0,True,Normal
+10309,Customer Support,Payment Verification,Medium,Cancelled,Payment Issue,2026-01-26 16:00:00,2026-01-27 14:00:00,22.0,True,Very Slow
+10310,Verification,Payment Verification,Medium,Completed,Data Error,2026-01-26 18:00:00,2026-01-27 14:00:00,20.0,True,Very Slow
+10311,Customer Support,Payment Verification,Medium,Delayed,No Exception,2026-01-26 20:00:00,2026-01-27 02:00:00,6.0,False,Normal
+10312,Fulfilment,Payment Verification,Low,Completed,Data Error,2026-01-26 22:00:00,2026-01-27 01:00:00,3.0,True,Fast
+10313,Customer Support,Document Review,High,Delayed,No Exception,2026-01-27 00:00:00,2026-01-28 00:00:00,24.0,False,Very Slow
+10314,Fulfilment,Customer Query,Low,Completed,No Exception,2026-01-27 02:00:00,2026-01-27 15:00:00,13.0,False,Slow
+10315,Fulfilment,Order Processing,Medium,Completed,System Issue,2026-01-27 04:00:00,2026-01-27 17:00:00,13.0,True,Slow
+10316,Customer Support,New Order,Medium,Pending,Data Error,2026-01-27 06:00:00,2026-01-27 08:00:00,2.0,True,Fast
+10317,Fulfilment,Customer Query,Medium,Completed,Payment Issue,2026-01-27 08:00:00,2026-01-27 13:00:00,5.0,True,Normal
+10318,Sales,Payment Verification,Low,Pending,Data Error,2026-01-27 10:00:00,2026-01-28 03:00:00,17.0,True,Very Slow
+10319,Fulfilment,Customer Query,Low,Cancelled,System Issue,2026-01-27 12:00:00,2026-01-27 18:00:00,6.0,True,Normal
+10320,Verification,Order Processing,Medium,Cancelled,No Exception,2026-01-27 14:00:00,2026-01-27 16:00:00,2.0,False,Fast
+10321,Customer Support,New Order,Low,Pending,System Issue,2026-01-27 16:00:00,2026-01-27 20:00:00,4.0,True,Fast
+10322,Sales,New Order,Low,Pending,Missing Document,2026-01-27 18:00:00,2026-01-28 16:00:00,22.0,True,Very Slow
+10323,Customer Support,Order Processing,Medium,Delayed,Missing Document,2026-01-27 20:00:00,2026-01-28 07:00:00,11.0,True,Slow
+10324,Verification,Order Processing,Low,Delayed,Payment Issue,2026-01-27 22:00:00,2026-01-28 06:00:00,8.0,True,Normal
+10325,Verification,Payment Verification,High,Delayed,System Issue,2026-01-28 00:00:00,2026-01-28 12:00:00,12.0,True,Slow
+10326,Verification,New Order,High,Cancelled,Payment Issue,2026-01-28 02:00:00,2026-01-28 10:00:00,8.0,True,Normal
+10327,Fulfilment,Customer Query,High,Delayed,Payment Issue,2026-01-28 04:00:00,2026-01-28 15:00:00,11.0,True,Slow
+10328,Fulfilment,Document Review,High,Completed,Missing Document,2026-01-28 06:00:00,2026-01-29 04:00:00,22.0,True,Very Slow
+10329,Customer Support,Document Review,Medium,Completed,Payment Issue,2026-01-28 08:00:00,2026-01-29 04:00:00,20.0,True,Very Slow
+10330,Customer Support,Order Processing,Medium,Delayed,Missing Document,2026-01-28 10:00:00,2026-01-28 18:00:00,8.0,True,Normal
+10331,Sales,Payment Verification,Medium,Completed,No Exception,2026-01-28 12:00:00,2026-01-28 20:00:00,8.0,False,Normal
+10332,Sales,Document Review,High,Cancelled,System Issue,2026-01-28 14:00:00,2026-01-29 07:00:00,17.0,True,Very Slow
+10333,Customer Support,New Order,High,Completed,Payment Issue,2026-01-28 16:00:00,2026-01-29 12:00:00,20.0,True,Very Slow
+10334,Fulfilment,Order Processing,Low,Cancelled,Missing Document,2026-01-28 18:00:00,2026-01-29 14:00:00,20.0,True,Very Slow
+10335,Verification,Customer Query,Low,Pending,Data Error,2026-01-28 20:00:00,2026-01-29 19:00:00,23.0,True,Very Slow
+10336,Customer Support,Order Processing,High,Pending,Payment Issue,2026-01-28 22:00:00,2026-01-29 14:00:00,16.0,True,Slow
+10337,Sales,Customer Query,High,Pending,No Exception,2026-01-29 00:00:00,2026-01-29 14:00:00,14.0,False,Slow
+10338,Fulfilment,Order Processing,High,Pending,No Exception,2026-01-29 02:00:00,2026-01-29 13:00:00,11.0,False,Slow
+10339,Customer Support,Order Processing,High,Completed,Data Error,2026-01-29 04:00:00,2026-01-29 11:00:00,7.0,True,Normal
+10340,Customer Support,Order Processing,Low,Delayed,Missing Document,2026-01-29 06:00:00,2026-01-29 22:00:00,16.0,True,Slow
+10341,Fulfilment,Customer Query,High,Completed,Payment Issue,2026-01-29 08:00:00,2026-01-29 21:00:00,13.0,True,Slow
+10342,Customer Support,Customer Query,Low,Cancelled,Missing Document,2026-01-29 10:00:00,2026-01-30 01:00:00,15.0,True,Slow
+10343,Fulfilment,Order Processing,High,Completed,No Exception,2026-01-29 12:00:00,2026-01-30 12:00:00,24.0,False,Very Slow
+10344,Verification,Document Review,High,Completed,Missing Document,2026-01-29 14:00:00,2026-01-30 06:00:00,16.0,True,Slow
+10345,Fulfilment,Payment Verification,High,Cancelled,No Exception,2026-01-29 16:00:00,2026-01-30 13:00:00,21.0,False,Very Slow
+10346,Fulfilment,Payment Verification,Low,Pending,Missing Document,2026-01-29 18:00:00,2026-01-30 17:00:00,23.0,True,Very Slow
+10347,Fulfilment,Payment Verification,Low,Pending,Data Error,2026-01-29 20:00:00,2026-01-30 20:00:00,24.0,True,Very Slow
+10348,Customer Support,Customer Query,Medium,Pending,System Issue,2026-01-29 22:00:00,2026-01-30 07:00:00,9.0,True,Slow
+10349,Customer Support,Customer Query,High,Delayed,Data Error,2026-01-30 00:00:00,2026-01-30 03:00:00,3.0,True,Fast
+10350,Fulfilment,Document Review,Medium,Cancelled,Data Error,2026-01-30 02:00:00,2026-01-30 21:00:00,19.0,True,Very Slow
+10351,Customer Support,Payment Verification,Medium,Cancelled,System Issue,2026-01-30 04:00:00,2026-01-31 00:00:00,20.0,True,Very Slow
+10352,Sales,Payment Verification,Low,Completed,System Issue,2026-01-30 06:00:00,2026-01-30 11:00:00,5.0,True,Normal
+10353,Sales,Order Processing,Low,Delayed,Payment Issue,2026-01-30 08:00:00,2026-01-30 18:00:00,10.0,True,Slow
+10354,Customer Support,Customer Query,Medium,Pending,Payment Issue,2026-01-30 10:00:00,2026-01-31 03:00:00,17.0,True,Very Slow
+10355,Customer Support,Payment Verification,High,Delayed,Data Error,2026-01-30 12:00:00,2026-01-31 03:00:00,15.0,True,Slow
+10356,Fulfilment,Document Review,Low,Cancelled,Data Error,2026-01-30 14:00:00,2026-01-31 13:00:00,23.0,True,Very Slow
+10357,Verification,Document Review,High,Cancelled,No Exception,2026-01-30 16:00:00,2026-01-31 00:00:00,8.0,False,Normal
+10358,Customer Support,Payment Verification,High,Completed,No Exception,2026-01-30 18:00:00,2026-01-31 09:00:00,15.0,False,Slow
+10359,Sales,Customer Query,Medium,Completed,Payment Issue,2026-01-30 20:00:00,2026-01-31 17:00:00,21.0,True,Very Slow
+10360,Fulfilment,Document Review,Medium,Cancelled,Payment Issue,2026-01-30 22:00:00,2026-01-31 12:00:00,14.0,True,Slow
+10361,Customer Support,Order Processing,Medium,Pending,No Exception,2026-01-31 00:00:00,2026-01-31 20:00:00,20.0,False,Very Slow
+10362,Sales,Document Review,Medium,Pending,No Exception,2026-01-31 02:00:00,2026-01-31 09:00:00,7.0,False,Normal
+10363,Sales,New Order,Low,Delayed,Missing Document,2026-01-31 04:00:00,2026-02-01 01:00:00,21.0,True,Very Slow
+10364,Verification,New Order,Low,Cancelled,Missing Document,2026-01-31 06:00:00,2026-02-01 05:00:00,23.0,True,Very Slow
+10365,Fulfilment,Customer Query,Medium,Cancelled,No Exception,2026-01-31 08:00:00,2026-01-31 20:00:00,12.0,False,Slow
+10366,Fulfilment,Payment Verification,Low,Pending,Missing Document,2026-01-31 10:00:00,2026-02-01 03:00:00,17.0,True,Very Slow
+10367,Verification,Customer Query,Medium,Pending,System Issue,2026-01-31 12:00:00,2026-02-01 05:00:00,17.0,True,Very Slow
+10368,Verification,Customer Query,High,Cancelled,Payment Issue,2026-01-31 14:00:00,2026-02-01 00:00:00,10.0,True,Slow
+10369,Fulfilment,Customer Query,High,Completed,Payment Issue,2026-01-31 16:00:00,2026-02-01 11:00:00,19.0,True,Very Slow
+10370,Fulfilment,Customer Query,High,Cancelled,No Exception,2026-01-31 18:00:00,2026-02-01 08:00:00,14.0,False,Slow
+10371,Customer Support,Order Processing,Medium,Cancelled,Data Error,2026-01-31 20:00:00,2026-02-01 07:00:00,11.0,True,Slow
+10372,Customer Support,Order Processing,High,Pending,No Exception,2026-01-31 22:00:00,2026-02-01 00:00:00,2.0,False,Fast
+10373,Verification,Document Review,Low,Pending,Missing Document,2026-02-01 00:00:00,2026-02-01 18:00:00,18.0,True,Very Slow
+10374,Customer Support,New Order,High,Completed,Data Error,2026-02-01 02:00:00,2026-02-01 09:00:00,7.0,True,Normal
+10375,Sales,Customer Query,High,Completed,Missing Document,2026-02-01 04:00:00,2026-02-01 16:00:00,12.0,True,Slow
+10376,Customer Support,Document Review,High,Delayed,System Issue,2026-02-01 06:00:00,2026-02-01 08:00:00,2.0,True,Fast
+10377,Customer Support,New Order,Low,Cancelled,Missing Document,2026-02-01 08:00:00,2026-02-02 04:00:00,20.0,True,Very Slow
+10378,Sales,Payment Verification,Medium,Pending,System Issue,2026-02-01 10:00:00,2026-02-02 04:00:00,18.0,True,Very Slow
+10379,Verification,Order Processing,Low,Completed,System Issue,2026-02-01 12:00:00,2026-02-01 18:00:00,6.0,True,Normal
+10380,Sales,New Order,Medium,Delayed,Missing Document,2026-02-01 14:00:00,2026-02-02 14:00:00,24.0,True,Very Slow
+10381,Customer Support,Payment Verification,Medium,Delayed,Missing Document,2026-02-01 16:00:00,2026-02-02 02:00:00,10.0,True,Slow
+10382,Verification,New Order,High,Pending,System Issue,2026-02-01 18:00:00,2026-02-02 14:00:00,20.0,True,Very Slow
+10383,Customer Support,Order Processing,Medium,Pending,Data Error,2026-02-01 20:00:00,2026-02-02 11:00:00,15.0,True,Slow
+10384,Sales,Order Processing,Low,Delayed,System Issue,2026-02-01 22:00:00,2026-02-02 03:00:00,5.0,True,Normal
+10385,Sales,Document Review,Low,Completed,Payment Issue,2026-02-02 00:00:00,2026-02-02 20:00:00,20.0,True,Very Slow
+10386,Customer Support,Customer Query,Medium,Delayed,System Issue,2026-02-02 02:00:00,2026-02-02 05:00:00,3.0,True,Fast
+10387,Fulfilment,New Order,High,Cancelled,Data Error,2026-02-02 04:00:00,2026-02-02 09:00:00,5.0,True,Normal
+10388,Fulfilment,New Order,High,Cancelled,Payment Issue,2026-02-02 06:00:00,2026-02-02 14:00:00,8.0,True,Normal
+10389,Sales,Payment Verification,Low,Pending,No Exception,2026-02-02 08:00:00,2026-02-02 16:00:00,8.0,False,Normal
+10390,Sales,Order Processing,High,Completed,No Exception,2026-02-02 10:00:00,2026-02-02 18:00:00,8.0,False,Normal
+10391,Fulfilment,New Order,Medium,Completed,Data Error,2026-02-02 12:00:00,2026-02-03 00:00:00,12.0,True,Slow
+10392,Fulfilment,Order Processing,Medium,Cancelled,System Issue,2026-02-02 14:00:00,2026-02-03 14:00:00,24.0,True,Very Slow
+10393,Customer Support,New Order,Low,Delayed,Missing Document,2026-02-02 16:00:00,2026-02-03 15:00:00,23.0,True,Very Slow
+10394,Customer Support,Document Review,Medium,Pending,Data Error,2026-02-02 18:00:00,2026-02-03 02:00:00,8.0,True,Normal
+10395,Fulfilment,Customer Query,Low,Delayed,Payment Issue,2026-02-02 20:00:00,2026-02-03 07:00:00,11.0,True,Slow
+10396,Customer Support,New Order,Medium,Delayed,Payment Issue,2026-02-02 22:00:00,2026-02-03 12:00:00,14.0,True,Slow
+10397,Customer Support,Order Processing,Low,Delayed,No Exception,2026-02-03 00:00:00,2026-02-03 08:00:00,8.0,False,Normal
+10398,Verification,Document Review,High,Completed,Payment Issue,2026-02-03 02:00:00,2026-02-04 02:00:00,24.0,True,Very Slow
+10399,Customer Support,New Order,Medium,Cancelled,Data Error,2026-02-03 04:00:00,2026-02-03 14:00:00,10.0,True,Slow
+10400,Sales,Payment Verification,Medium,Completed,Payment Issue,2026-02-03 06:00:00,2026-02-03 13:00:00,7.0,True,Normal
+10401,Customer Support,Customer Query,Low,Cancelled,Data Error,2026-02-03 08:00:00,2026-02-04 01:00:00,17.0,True,Very Slow
+10402,Customer Support,New Order,Low,Pending,Missing Document,2026-02-03 10:00:00,2026-02-03 14:00:00,4.0,True,Fast
+10403,Fulfilment,Document Review,Medium,Pending,No Exception,2026-02-03 12:00:00,2026-02-04 01:00:00,13.0,False,Slow
+10404,Sales,Payment Verification,Low,Delayed,Payment Issue,2026-02-03 14:00:00,2026-02-03 18:00:00,4.0,True,Fast
+10405,Customer Support,Document Review,Medium,Cancelled,Data Error,2026-02-03 16:00:00,2026-02-03 21:00:00,5.0,True,Normal
+10406,Customer Support,Document Review,High,Cancelled,System Issue,2026-02-03 18:00:00,2026-02-04 16:00:00,22.0,True,Very Slow
+10407,Verification,Payment Verification,Low,Cancelled,No Exception,2026-02-03 20:00:00,2026-02-04 00:00:00,4.0,False,Fast
+10408,Customer Support,Document Review,Medium,Delayed,Missing Document,2026-02-03 22:00:00,2026-02-04 16:00:00,18.0,True,Very Slow
+10409,Customer Support,Payment Verification,High,Delayed,Data Error,2026-02-04 00:00:00,2026-02-04 06:00:00,6.0,True,Normal
+10410,Verification,New Order,High,Pending,Missing Document,2026-02-04 02:00:00,2026-02-05 02:00:00,24.0,True,Very Slow
+10411,Fulfilment,Payment Verification,Medium,Completed,Missing Document,2026-02-04 04:00:00,2026-02-05 04:00:00,24.0,True,Very Slow
+10412,Customer Support,Payment Verification,Low,Cancelled,Payment Issue,2026-02-04 06:00:00,2026-02-05 05:00:00,23.0,True,Very Slow
+10413,Verification,Customer Query,Medium,Cancelled,Payment Issue,2026-02-04 08:00:00,2026-02-05 06:00:00,22.0,True,Very Slow
+10414,Sales,Payment Verification,High,Completed,Data Error,2026-02-04 10:00:00,2026-02-04 12:00:00,2.0,True,Fast
+10415,Fulfilment,Payment Verification,Medium,Cancelled,System Issue,2026-02-04 12:00:00,2026-02-05 11:00:00,23.0,True,Very Slow
+10416,Sales,New Order,Low,Delayed,Data Error,2026-02-04 14:00:00,2026-02-05 01:00:00,11.0,True,Slow
+10417,Sales,Customer Query,High,Delayed,System Issue,2026-02-04 16:00:00,2026-02-05 06:00:00,14.0,True,Slow
+10418,Verification,Order Processing,Medium,Cancelled,Missing Document,2026-02-04 18:00:00,2026-02-04 23:00:00,5.0,True,Normal
+10419,Customer Support,New Order,Low,Delayed,No Exception,2026-02-04 20:00:00,2026-02-05 02:00:00,6.0,False,Normal
+10420,Verification,New Order,High,Delayed,Data Error,2026-02-04 22:00:00,2026-02-05 08:00:00,10.0,True,Slow
+10421,Verification,Order Processing,Low,Cancelled,Data Error,2026-02-05 00:00:00,2026-02-05 08:00:00,8.0,True,Normal
+10422,Verification,Payment Verification,High,Pending,System Issue,2026-02-05 02:00:00,2026-02-05 16:00:00,14.0,True,Slow
+10423,Verification,Document Review,Medium,Completed,Missing Document,2026-02-05 04:00:00,2026-02-06 04:00:00,24.0,True,Very Slow
+10424,Fulfilment,Customer Query,Low,Delayed,Missing Document,2026-02-05 06:00:00,2026-02-05 09:00:00,3.0,True,Fast
+10425,Customer Support,Document Review,High,Pending,System Issue,2026-02-05 08:00:00,2026-02-05 20:00:00,12.0,True,Slow
+10426,Sales,Order Processing,Low,Delayed,Missing Document,2026-02-05 10:00:00,2026-02-06 02:00:00,16.0,True,Slow
+10427,Sales,New Order,Low,Delayed,Payment Issue,2026-02-05 12:00:00,2026-02-06 11:00:00,23.0,True,Very Slow
+10428,Customer Support,New Order,Medium,Completed,No Exception,2026-02-05 14:00:00,2026-02-06 07:00:00,17.0,False,Very Slow
+10429,Sales,Customer Query,Low,Delayed,Data Error,2026-02-05 16:00:00,2026-02-05 17:00:00,1.0,True,Fast
+10430,Customer Support,New Order,High,Completed,No Exception,2026-02-05 18:00:00,2026-02-06 17:00:00,23.0,False,Very Slow
+10431,Sales,New Order,High,Completed,Data Error,2026-02-05 20:00:00,2026-02-06 06:00:00,10.0,True,Slow
+10432,Verification,Customer Query,High,Completed,Payment Issue,2026-02-05 22:00:00,2026-02-06 21:00:00,23.0,True,Very Slow
+10433,Sales,Customer Query,High,Pending,Missing Document,2026-02-06 00:00:00,2026-02-06 10:00:00,10.0,True,Slow
+10434,Customer Support,Order Processing,Medium,Cancelled,System Issue,2026-02-06 02:00:00,2026-02-06 23:00:00,21.0,True,Very Slow
+10435,Customer Support,New Order,Low,Pending,Payment Issue,2026-02-06 04:00:00,2026-02-07 04:00:00,24.0,True,Very Slow
+10436,Customer Support,New Order,Medium,Cancelled,No Exception,2026-02-06 06:00:00,2026-02-06 08:00:00,2.0,False,Fast
+10437,Customer Support,Order Processing,Low,Cancelled,System Issue,2026-02-06 08:00:00,2026-02-06 17:00:00,9.0,True,Slow
+10438,Customer Support,Payment Verification,Low,Completed,Missing Document,2026-02-06 10:00:00,2026-02-07 08:00:00,22.0,True,Very Slow
+10439,Fulfilment,Payment Verification,Low,Delayed,Payment Issue,2026-02-06 12:00:00,2026-02-07 01:00:00,13.0,True,Slow
+10440,Fulfilment,Payment Verification,Medium,Completed,System Issue,2026-02-06 14:00:00,2026-02-07 06:00:00,16.0,True,Slow
+10441,Sales,Order Processing,Low,Delayed,Payment Issue,2026-02-06 16:00:00,2026-02-07 10:00:00,18.0,True,Very Slow
+10442,Customer Support,New Order,Medium,Cancelled,Payment Issue,2026-02-06 18:00:00,2026-02-07 13:00:00,19.0,True,Very Slow
+10443,Sales,Order Processing,High,Completed,Missing Document,2026-02-06 20:00:00,2026-02-07 08:00:00,12.0,True,Slow
+10444,Customer Support,Order Processing,High,Delayed,Data Error,2026-02-06 22:00:00,2026-02-07 06:00:00,8.0,True,Normal
+10445,Customer Support,Payment Verification,Low,Pending,System Issue,2026-02-07 00:00:00,2026-02-07 17:00:00,17.0,True,Very Slow
+10446,Fulfilment,Document Review,Medium,Delayed,Missing Document,2026-02-07 02:00:00,2026-02-07 17:00:00,15.0,True,Slow
+10447,Fulfilment,New Order,High,Completed,Payment Issue,2026-02-07 04:00:00,2026-02-07 14:00:00,10.0,True,Slow
+10448,Verification,Payment Verification,Medium,Pending,Missing Document,2026-02-07 06:00:00,2026-02-07 21:00:00,15.0,True,Slow
+10449,Fulfilment,Document Review,Medium,Delayed,Data Error,2026-02-07 08:00:00,2026-02-07 23:00:00,15.0,True,Slow
+10450,Verification,Document Review,Low,Delayed,System Issue,2026-02-07 10:00:00,2026-02-08 09:00:00,23.0,True,Very Slow
+10451,Verification,Customer Query,High,Delayed,Data Error,2026-02-07 12:00:00,2026-02-07 19:00:00,7.0,True,Normal
+10452,Verification,New Order,Low,Delayed,No Exception,2026-02-07 14:00:00,2026-02-08 03:00:00,13.0,False,Slow
+10453,Verification,Document Review,Low,Delayed,System Issue,2026-02-07 16:00:00,2026-02-08 09:00:00,17.0,True,Very Slow
+10454,Verification,Payment Verification,High,Pending,Data Error,2026-02-07 18:00:00,2026-02-08 03:00:00,9.0,True,Slow
+10455,Sales,Customer Query,High,Cancelled,Payment Issue,2026-02-07 20:00:00,2026-02-08 04:00:00,8.0,True,Normal
+10456,Fulfilment,New Order,Medium,Pending,System Issue,2026-02-07 22:00:00,2026-02-08 18:00:00,20.0,True,Very Slow
+10457,Verification,Order Processing,High,Pending,System Issue,2026-02-08 00:00:00,2026-02-08 21:00:00,21.0,True,Very Slow
+10458,Customer Support,Payment Verification,Medium,Pending,Missing Document,2026-02-08 02:00:00,2026-02-08 20:00:00,18.0,True,Very Slow
+10459,Fulfilment,Document Review,Medium,Cancelled,Payment Issue,2026-02-08 04:00:00,2026-02-08 17:00:00,13.0,True,Slow
+10460,Fulfilment,Document Review,Medium,Completed,No Exception,2026-02-08 06:00:00,2026-02-08 22:00:00,16.0,False,Slow
+10461,Verification,Payment Verification,High,Cancelled,Data Error,2026-02-08 08:00:00,2026-02-08 17:00:00,9.0,True,Slow
+10462,Sales,Document Review,Low,Pending,Missing Document,2026-02-08 10:00:00,2026-02-08 22:00:00,12.0,True,Slow
+10463,Verification,Customer Query,Medium,Delayed,Data Error,2026-02-08 12:00:00,2026-02-09 00:00:00,12.0,True,Slow
+10464,Sales,New Order,Low,Delayed,No Exception,2026-02-08 14:00:00,2026-02-08 20:00:00,6.0,False,Normal
+10465,Customer Support,Customer Query,Low,Pending,No Exception,2026-02-08 16:00:00,2026-02-09 11:00:00,19.0,False,Very Slow
+10466,Fulfilment,Document Review,High,Delayed,System Issue,2026-02-08 18:00:00,2026-02-09 01:00:00,7.0,True,Normal
+10467,Customer Support,Order Processing,Low,Pending,No Exception,2026-02-08 20:00:00,2026-02-08 23:00:00,3.0,False,Fast
+10468,Sales,New Order,Low,Delayed,Data Error,2026-02-08 22:00:00,2026-02-09 14:00:00,16.0,True,Slow
+10469,Sales,New Order,High,Cancelled,Payment Issue,2026-02-09 00:00:00,2026-02-09 18:00:00,18.0,True,Very Slow
+10470,Customer Support,Payment Verification,Medium,Completed,Payment Issue,2026-02-09 02:00:00,2026-02-09 18:00:00,16.0,True,Slow
+10471,Sales,Payment Verification,Low,Completed,System Issue,2026-02-09 04:00:00,2026-02-10 03:00:00,23.0,True,Very Slow
+10472,Customer Support,Order Processing,High,Cancelled,Data Error,2026-02-09 06:00:00,2026-02-09 13:00:00,7.0,True,Normal
+10473,Fulfilment,New Order,Low,Cancelled,Data Error,2026-02-09 08:00:00,2026-02-09 12:00:00,4.0,True,Fast
+10474,Customer Support,Order Processing,Low,Pending,No Exception,2026-02-09 10:00:00,2026-02-09 18:00:00,8.0,False,Normal
+10475,Fulfilment,Payment Verification,Medium,Pending,Data Error,2026-02-09 12:00:00,2026-02-10 01:00:00,13.0,True,Slow
+10476,Customer Support,Payment Verification,Low,Pending,Missing Document,2026-02-09 14:00:00,2026-02-10 03:00:00,13.0,True,Slow
+10477,Sales,New Order,High,Delayed,No Exception,2026-02-09 16:00:00,2026-02-10 09:00:00,17.0,False,Very Slow
+10478,Customer Support,Customer Query,Low,Pending,Missing Document,2026-02-09 18:00:00,2026-02-10 11:00:00,17.0,True,Very Slow
+10479,Sales,Document Review,Medium,Cancelled,System Issue,2026-02-09 20:00:00,2026-02-10 01:00:00,5.0,True,Normal
+10480,Customer Support,Payment Verification,Medium,Completed,Payment Issue,2026-02-09 22:00:00,2026-02-10 04:00:00,6.0,True,Normal
+10481,Customer Support,Payment Verification,High,Delayed,System Issue,2026-02-10 00:00:00,2026-02-10 19:00:00,19.0,True,Very Slow
+10482,Verification,Customer Query,Medium,Pending,Payment Issue,2026-02-10 02:00:00,2026-02-10 15:00:00,13.0,True,Slow
+10483,Sales,Customer Query,Low,Delayed,System Issue,2026-02-10 04:00:00,2026-02-10 18:00:00,14.0,True,Slow
+10484,Verification,Order Processing,Medium,Delayed,Data Error,2026-02-10 06:00:00,2026-02-11 04:00:00,22.0,True,Very Slow
+10485,Sales,Order Processing,High,Pending,Missing Document,2026-02-10 08:00:00,2026-02-10 12:00:00,4.0,True,Fast
+10486,Verification,Document Review,Medium,Delayed,Payment Issue,2026-02-10 10:00:00,2026-02-10 17:00:00,7.0,True,Normal
+10487,Fulfilment,Document Review,Medium,Completed,No Exception,2026-02-10 12:00:00,2026-02-10 20:00:00,8.0,False,Normal
+10488,Customer Support,New Order,Medium,Cancelled,Missing Document,2026-02-10 14:00:00,2026-02-11 03:00:00,13.0,True,Slow
+10489,Sales,Order Processing,High,Cancelled,No Exception,2026-02-10 16:00:00,2026-02-10 22:00:00,6.0,False,Normal
+10490,Sales,Payment Verification,Medium,Completed,Missing Document,2026-02-10 18:00:00,2026-02-11 00:00:00,6.0,True,Normal
+10491,Customer Support,Order Processing,Medium,Delayed,Missing Document,2026-02-10 20:00:00,2026-02-11 20:00:00,24.0,True,Very Slow
+10492,Sales,Payment Verification,Low,Pending,System Issue,2026-02-10 22:00:00,2026-02-11 19:00:00,21.0,True,Very Slow
+10493,Sales,Customer Query,High,Delayed,Payment Issue,2026-02-11 00:00:00,2026-02-11 03:00:00,3.0,True,Fast
+10494,Verification,Order Processing,Medium,Completed,Payment Issue,2026-02-11 02:00:00,2026-02-11 05:00:00,3.0,True,Fast
+10495,Sales,Customer Query,High,Delayed,Missing Document,2026-02-11 04:00:00,2026-02-11 17:00:00,13.0,True,Slow
+10496,Fulfilment,Document Review,Medium,Cancelled,Data Error,2026-02-11 06:00:00,2026-02-12 04:00:00,22.0,True,Very Slow
+10497,Fulfilment,Document Review,Medium,Delayed,Data Error,2026-02-11 08:00:00,2026-02-11 10:00:00,2.0,True,Fast
+10498,Customer Support,New Order,Medium,Completed,No Exception,2026-02-11 10:00:00,2026-02-12 02:00:00,16.0,False,Slow
+10499,Sales,Order Processing,Low,Cancelled,No Exception,2026-02-11 12:00:00,2026-02-12 10:00:00,22.0,False,Very Slow
+10500,Customer Support,Customer Query,Low,Delayed,System Issue,2026-02-11 14:00:00,2026-02-11 20:00:00,6.0,True,Normal
+10501,Fulfilment,Payment Verification,Low,Delayed,Missing Document,2026-02-11 16:00:00,2026-02-12 00:00:00,8.0,True,Normal
+10502,Sales,Document Review,High,Cancelled,No Exception,2026-02-11 18:00:00,2026-02-12 17:00:00,23.0,False,Very Slow
+10503,Sales,Document Review,High,Pending,No Exception,2026-02-11 20:00:00,2026-02-12 04:00:00,8.0,False,Normal
+10504,Customer Support,Payment Verification,Low,Cancelled,Missing Document,2026-02-11 22:00:00,2026-02-12 04:00:00,6.0,True,Normal
+10505,Fulfilment,Customer Query,High,Pending,System Issue,2026-02-12 00:00:00,2026-02-12 14:00:00,14.0,True,Slow
+10506,Sales,Customer Query,Medium,Completed,No Exception,2026-02-12 02:00:00,2026-02-12 05:00:00,3.0,False,Fast
+10507,Customer Support,Order Processing,Medium,Completed,System Issue,2026-02-12 04:00:00,2026-02-12 14:00:00,10.0,True,Slow
+10508,Fulfilment,Order Processing,Medium,Cancelled,Payment Issue,2026-02-12 06:00:00,2026-02-12 09:00:00,3.0,True,Fast
+10509,Customer Support,New Order,Low,Cancelled,System Issue,2026-02-12 08:00:00,2026-02-12 20:00:00,12.0,True,Slow
+10510,Verification,Document Review,High,Completed,Data Error,2026-02-12 10:00:00,2026-02-13 03:00:00,17.0,True,Very Slow
+10511,Sales,Order Processing,Low,Pending,Data Error,2026-02-12 12:00:00,2026-02-12 17:00:00,5.0,True,Normal
+10512,Verification,Customer Query,High,Completed,System Issue,2026-02-12 14:00:00,2026-02-13 10:00:00,20.0,True,Very Slow
+10513,Fulfilment,Payment Verification,Medium,Cancelled,Data Error,2026-02-12 16:00:00,2026-02-13 01:00:00,9.0,True,Slow
+10514,Verification,Customer Query,Low,Completed,Payment Issue,2026-02-12 18:00:00,2026-02-13 15:00:00,21.0,True,Very Slow
+10515,Verification,Document Review,High,Cancelled,Missing Document,2026-02-12 20:00:00,2026-02-13 16:00:00,20.0,True,Very Slow
+10516,Fulfilment,Customer Query,High,Cancelled,Data Error,2026-02-12 22:00:00,2026-02-13 05:00:00,7.0,True,Normal
+10517,Customer Support,New Order,Medium,Completed,Data Error,2026-02-13 00:00:00,2026-02-13 22:00:00,22.0,True,Very Slow
+10518,Verification,Document Review,Low,Pending,System Issue,2026-02-13 02:00:00,2026-02-13 06:00:00,4.0,True,Fast
+10519,Customer Support,Payment Verification,Low,Delayed,Payment Issue,2026-02-13 04:00:00,2026-02-13 17:00:00,13.0,True,Slow
+10520,Verification,New Order,Low,Completed,Missing Document,2026-02-13 06:00:00,2026-02-13 19:00:00,13.0,True,Slow
+10521,Customer Support,Document Review,Medium,Delayed,System Issue,2026-02-13 08:00:00,2026-02-13 18:00:00,10.0,True,Slow
+10522,Fulfilment,Payment Verification,Low,Completed,System Issue,2026-02-13 10:00:00,2026-02-14 04:00:00,18.0,True,Very Slow
+10523,Verification,New Order,Medium,Delayed,Payment Issue,2026-02-13 12:00:00,2026-02-14 05:00:00,17.0,True,Very Slow
+10524,Fulfilment,New Order,Medium,Pending,Missing Document,2026-02-13 14:00:00,2026-02-14 10:00:00,20.0,True,Very Slow
+10525,Verification,Document Review,Medium,Pending,Payment Issue,2026-02-13 16:00:00,2026-02-14 12:00:00,20.0,True,Very Slow
+10526,Fulfilment,Order Processing,High,Completed,Missing Document,2026-02-13 18:00:00,2026-02-14 07:00:00,13.0,True,Slow
+10527,Fulfilment,New Order,Low,Cancelled,Payment Issue,2026-02-13 20:00:00,2026-02-14 13:00:00,17.0,True,Very Slow
+10528,Verification,New Order,Low,Delayed,System Issue,2026-02-13 22:00:00,2026-02-14 20:00:00,22.0,True,Very Slow
+10529,Verification,Payment Verification,Medium,Cancelled,System Issue,2026-02-14 00:00:00,2026-02-14 04:00:00,4.0,True,Fast
+10530,Verification,Customer Query,Medium,Cancelled,No Exception,2026-02-14 02:00:00,2026-02-14 03:00:00,1.0,False,Fast
+10531,Sales,Document Review,Low,Cancelled,Data Error,2026-02-14 04:00:00,2026-02-14 05:00:00,1.0,True,Fast
+10532,Customer Support,Document Review,Medium,Pending,Payment Issue,2026-02-14 06:00:00,2026-02-14 21:00:00,15.0,True,Slow
+10533,Sales,Order Processing,Low,Completed,No Exception,2026-02-14 08:00:00,2026-02-14 21:00:00,13.0,False,Slow
+10534,Sales,Order Processing,High,Completed,Data Error,2026-02-14 10:00:00,2026-02-15 03:00:00,17.0,True,Very Slow
+10535,Fulfilment,Document Review,Medium,Pending,Payment Issue,2026-02-14 12:00:00,2026-02-15 12:00:00,24.0,True,Very Slow
+10536,Verification,Order Processing,Low,Pending,Missing Document,2026-02-14 14:00:00,2026-02-14 22:00:00,8.0,True,Normal
+10537,Customer Support,Payment Verification,Medium,Completed,Data Error,2026-02-14 16:00:00,2026-02-15 10:00:00,18.0,True,Very Slow
+10538,Fulfilment,Document Review,Low,Cancelled,System Issue,2026-02-14 18:00:00,2026-02-15 07:00:00,13.0,True,Slow
+10539,Sales,Order Processing,Low,Delayed,No Exception,2026-02-14 20:00:00,2026-02-15 19:00:00,23.0,False,Very Slow
+10540,Verification,Document Review,Medium,Delayed,Data Error,2026-02-14 22:00:00,2026-02-15 12:00:00,14.0,True,Slow
+10541,Fulfilment,Customer Query,High,Delayed,Data Error,2026-02-15 00:00:00,2026-02-15 08:00:00,8.0,True,Normal
+10542,Verification,New Order,Low,Cancelled,System Issue,2026-02-15 02:00:00,2026-02-15 10:00:00,8.0,True,Normal
+10543,Fulfilment,Document Review,Low,Completed,Payment Issue,2026-02-15 04:00:00,2026-02-15 19:00:00,15.0,True,Slow
+10544,Verification,New Order,Low,Pending,Missing Document,2026-02-15 06:00:00,2026-02-15 19:00:00,13.0,True,Slow
+10545,Sales,Order Processing,High,Completed,System Issue,2026-02-15 08:00:00,2026-02-15 15:00:00,7.0,True,Normal
+10546,Customer Support,New Order,High,Cancelled,Missing Document,2026-02-15 10:00:00,2026-02-15 15:00:00,5.0,True,Normal
+10547,Sales,Document Review,Medium,Pending,Payment Issue,2026-02-15 12:00:00,2026-02-16 05:00:00,17.0,True,Very Slow
+10548,Customer Support,Customer Query,High,Cancelled,Data Error,2026-02-15 14:00:00,2026-02-16 06:00:00,16.0,True,Slow
+10549,Verification,Order Processing,Medium,Delayed,Missing Document,2026-02-15 16:00:00,2026-02-16 15:00:00,23.0,True,Very Slow
+10550,Fulfilment,Document Review,Medium,Delayed,No Exception,2026-02-15 18:00:00,2026-02-15 20:00:00,2.0,False,Fast
+10551,Sales,Order Processing,High,Cancelled,No Exception,2026-02-15 20:00:00,2026-02-16 18:00:00,22.0,False,Very Slow
+10552,Customer Support,Payment Verification,Medium,Pending,System Issue,2026-02-15 22:00:00,2026-02-16 16:00:00,18.0,True,Very Slow
+10553,Sales,New Order,High,Pending,Payment Issue,2026-02-16 00:00:00,2026-02-16 17:00:00,17.0,True,Very Slow
+10554,Customer Support,Payment Verification,Medium,Completed,System Issue,2026-02-16 02:00:00,2026-02-16 09:00:00,7.0,True,Normal
+10555,Sales,Document Review,High,Delayed,System Issue,2026-02-16 04:00:00,2026-02-16 17:00:00,13.0,True,Slow
+10556,Customer Support,Customer Query,High,Completed,System Issue,2026-02-16 06:00:00,2026-02-17 00:00:00,18.0,True,Very Slow
+10557,Customer Support,Order Processing,Medium,Completed,No Exception,2026-02-16 08:00:00,2026-02-16 22:00:00,14.0,False,Slow
+10558,Verification,New Order,Low,Cancelled,No Exception,2026-02-16 10:00:00,2026-02-17 04:00:00,18.0,False,Very Slow
+10559,Customer Support,Order Processing,Medium,Cancelled,System Issue,2026-02-16 12:00:00,2026-02-17 01:00:00,13.0,True,Slow
+10560,Verification,Document Review,High,Completed,No Exception,2026-02-16 14:00:00,2026-02-17 01:00:00,11.0,False,Slow
+10561,Customer Support,Order Processing,Low,Delayed,Payment Issue,2026-02-16 16:00:00,2026-02-17 13:00:00,21.0,True,Very Slow
+10562,Fulfilment,New Order,Medium,Cancelled,System Issue,2026-02-16 18:00:00,2026-02-17 15:00:00,21.0,True,Very Slow
+10563,Fulfilment,Document Review,Medium,Completed,No Exception,2026-02-16 20:00:00,2026-02-17 12:00:00,16.0,False,Slow
+10564,Fulfilment,Order Processing,Medium,Completed,Missing Document,2026-02-16 22:00:00,2026-02-17 21:00:00,23.0,True,Very Slow
+10565,Customer Support,Customer Query,Low,Completed,System Issue,2026-02-17 00:00:00,2026-02-17 17:00:00,17.0,True,Very Slow
+10566,Verification,Document Review,High,Completed,System Issue,2026-02-17 02:00:00,2026-02-17 10:00:00,8.0,True,Normal
+10567,Verification,Document Review,Medium,Completed,Payment Issue,2026-02-17 04:00:00,2026-02-17 23:00:00,19.0,True,Very Slow
+10568,Customer Support,Customer Query,Medium,Completed,Data Error,2026-02-17 06:00:00,2026-02-18 02:00:00,20.0,True,Very Slow
+10569,Fulfilment,Payment Verification,Medium,Cancelled,Data Error,2026-02-17 08:00:00,2026-02-17 23:00:00,15.0,True,Slow
+10570,Fulfilment,New Order,Medium,Delayed,Payment Issue,2026-02-17 10:00:00,2026-02-17 19:00:00,9.0,True,Slow
+10571,Verification,Payment Verification,Medium,Completed,Payment Issue,2026-02-17 12:00:00,2026-02-18 08:00:00,20.0,True,Very Slow
+10572,Fulfilment,Order Processing,High,Pending,Payment Issue,2026-02-17 14:00:00,2026-02-18 00:00:00,10.0,True,Slow
+10573,Sales,Customer Query,High,Cancelled,Data Error,2026-02-17 16:00:00,2026-02-18 04:00:00,12.0,True,Slow
+10574,Verification,Payment Verification,Medium,Cancelled,Payment Issue,2026-02-17 18:00:00,2026-02-18 15:00:00,21.0,True,Very Slow
+10575,Fulfilment,Document Review,Low,Completed,No Exception,2026-02-17 20:00:00,2026-02-18 19:00:00,23.0,False,Very Slow
+10576,Verification,Order Processing,High,Cancelled,System Issue,2026-02-17 22:00:00,2026-02-18 18:00:00,20.0,True,Very Slow
+10577,Sales,Order Processing,Low,Completed,System Issue,2026-02-18 00:00:00,2026-02-18 01:00:00,1.0,True,Fast
+10578,Verification,Payment Verification,High,Delayed,Missing Document,2026-02-18 02:00:00,2026-02-18 22:00:00,20.0,True,Very Slow
+10579,Verification,Payment Verification,Medium,Delayed,Missing Document,2026-02-18 04:00:00,2026-02-18 13:00:00,9.0,True,Slow
+10580,Verification,Customer Query,High,Cancelled,System Issue,2026-02-18 06:00:00,2026-02-19 04:00:00,22.0,True,Very Slow
+10581,Verification,New Order,Medium,Cancelled,No Exception,2026-02-18 08:00:00,2026-02-18 23:00:00,15.0,False,Slow
+10582,Sales,Payment Verification,High,Pending,Data Error,2026-02-18 10:00:00,2026-02-18 11:00:00,1.0,True,Fast
+10583,Customer Support,Payment Verification,Medium,Cancelled,Data Error,2026-02-18 12:00:00,2026-02-19 00:00:00,12.0,True,Slow
+10584,Verification,Document Review,Medium,Pending,No Exception,2026-02-18 14:00:00,2026-02-18 17:00:00,3.0,False,Fast
+10585,Verification,Order Processing,Medium,Delayed,Data Error,2026-02-18 16:00:00,2026-02-19 03:00:00,11.0,True,Slow
+10586,Fulfilment,New Order,Medium,Delayed,Payment Issue,2026-02-18 18:00:00,2026-02-18 20:00:00,2.0,True,Fast
+10587,Verification,Document Review,Low,Completed,System Issue,2026-02-18 20:00:00,2026-02-19 12:00:00,16.0,True,Slow
+10588,Fulfilment,Customer Query,Medium,Delayed,System Issue,2026-02-18 22:00:00,2026-02-19 07:00:00,9.0,True,Slow
+10589,Customer Support,Customer Query,Low,Pending,No Exception,2026-02-19 00:00:00,2026-02-19 15:00:00,15.0,False,Slow
+10590,Sales,Payment Verification,Low,Cancelled,Data Error,2026-02-19 02:00:00,2026-02-19 14:00:00,12.0,True,Slow
+10591,Sales,Payment Verification,Medium,Completed,Missing Document,2026-02-19 04:00:00,2026-02-19 05:00:00,1.0,True,Fast
+10592,Customer Support,Customer Query,Low,Pending,Missing Document,2026-02-19 06:00:00,2026-02-19 19:00:00,13.0,True,Slow
+10593,Sales,Payment Verification,High,Cancelled,Data Error,2026-02-19 08:00:00,2026-02-19 22:00:00,14.0,True,Slow
+10594,Customer Support,New Order,Medium,Completed,Missing Document,2026-02-19 10:00:00,2026-02-19 18:00:00,8.0,True,Normal
+10595,Customer Support,Payment Verification,Low,Delayed,No Exception,2026-02-19 12:00:00,2026-02-19 20:00:00,8.0,False,Normal
+10596,Customer Support,Order Processing,Medium,Pending,No Exception,2026-02-19 14:00:00,2026-02-20 02:00:00,12.0,False,Slow
+10597,Sales,Payment Verification,Medium,Cancelled,Data Error,2026-02-19 16:00:00,2026-02-19 17:00:00,1.0,True,Fast
+10598,Fulfilment,Document Review,Medium,Completed,Missing Document,2026-02-19 18:00:00,2026-02-20 05:00:00,11.0,True,Slow
+10599,Customer Support,New Order,Low,Completed,No Exception,2026-02-19 20:00:00,2026-02-20 04:00:00,8.0,False,Normal
+10600,Verification,Document Review,High,Delayed,No Exception,2026-02-19 22:00:00,2026-02-20 08:00:00,10.0,False,Slow
+10601,Sales,Document Review,High,Cancelled,Payment Issue,2026-02-20 00:00:00,2026-02-20 19:00:00,19.0,True,Very Slow
+10602,Customer Support,Order Processing,Low,Delayed,Payment Issue,2026-02-20 02:00:00,2026-02-20 13:00:00,11.0,True,Slow
+10603,Customer Support,New Order,Medium,Delayed,No Exception,2026-02-20 04:00:00,2026-02-20 11:00:00,7.0,False,Normal
+10604,Verification,New Order,Low,Cancelled,Data Error,2026-02-20 06:00:00,2026-02-20 17:00:00,11.0,True,Slow
+10605,Fulfilment,New Order,Low,Cancelled,System Issue,2026-02-20 08:00:00,2026-02-21 01:00:00,17.0,True,Very Slow
+10606,Fulfilment,New Order,Low,Cancelled,System Issue,2026-02-20 10:00:00,2026-02-20 11:00:00,1.0,True,Fast
+10607,Fulfilment,New Order,Medium,Pending,No Exception,2026-02-20 12:00:00,2026-02-21 09:00:00,21.0,False,Very Slow
+10608,Customer Support,Order Processing,Low,Cancelled,No Exception,2026-02-20 14:00:00,2026-02-21 11:00:00,21.0,False,Very Slow
+10609,Customer Support,Payment Verification,Medium,Completed,No Exception,2026-02-20 16:00:00,2026-02-21 00:00:00,8.0,False,Normal
+10610,Customer Support,Document Review,Low,Delayed,Data Error,2026-02-20 18:00:00,2026-02-21 17:00:00,23.0,True,Very Slow
+10611,Sales,New Order,High,Pending,Payment Issue,2026-02-20 20:00:00,2026-02-21 20:00:00,24.0,True,Very Slow
+10612,Verification,Payment Verification,Low,Cancelled,No Exception,2026-02-20 22:00:00,2026-02-21 04:00:00,6.0,False,Normal
+10613,Customer Support,Payment Verification,Low,Pending,No Exception,2026-02-21 00:00:00,2026-02-21 22:00:00,22.0,False,Very Slow
+10614,Verification,Document Review,High,Cancelled,Missing Document,2026-02-21 02:00:00,2026-02-21 20:00:00,18.0,True,Very Slow
+10615,Verification,Order Processing,Medium,Pending,Data Error,2026-02-21 04:00:00,2026-02-21 10:00:00,6.0,True,Normal
+10616,Fulfilment,Customer Query,Medium,Delayed,No Exception,2026-02-21 06:00:00,2026-02-21 11:00:00,5.0,False,Normal
+10617,Sales,Customer Query,Low,Delayed,Missing Document,2026-02-21 08:00:00,2026-02-21 21:00:00,13.0,True,Slow
+10618,Customer Support,Payment Verification,High,Completed,System Issue,2026-02-21 10:00:00,2026-02-22 05:00:00,19.0,True,Very Slow
+10619,Fulfilment,Document Review,Medium,Completed,No Exception,2026-02-21 12:00:00,2026-02-22 10:00:00,22.0,False,Very Slow
+10620,Fulfilment,Customer Query,Low,Cancelled,No Exception,2026-02-21 14:00:00,2026-02-21 22:00:00,8.0,False,Normal
+10621,Customer Support,Payment Verification,High,Delayed,Missing Document,2026-02-21 16:00:00,2026-02-22 01:00:00,9.0,True,Slow
+10622,Verification,Order Processing,Medium,Pending,Data Error,2026-02-21 18:00:00,2026-02-22 11:00:00,17.0,True,Very Slow
+10623,Fulfilment,Customer Query,Medium,Pending,No Exception,2026-02-21 20:00:00,2026-02-21 23:00:00,3.0,False,Fast
+10624,Verification,Payment Verification,High,Pending,System Issue,2026-02-21 22:00:00,2026-02-22 17:00:00,19.0,True,Very Slow
+10625,Sales,Payment Verification,High,Completed,No Exception,2026-02-22 00:00:00,2026-02-22 11:00:00,11.0,False,Slow
+10626,Verification,New Order,High,Pending,System Issue,2026-02-22 02:00:00,2026-02-23 02:00:00,24.0,True,Very Slow
+10627,Sales,Order Processing,High,Completed,Payment Issue,2026-02-22 04:00:00,2026-02-22 21:00:00,17.0,True,Very Slow
+10628,Verification,New Order,Low,Completed,Payment Issue,2026-02-22 06:00:00,2026-02-23 03:00:00,21.0,True,Very Slow
+10629,Fulfilment,Document Review,High,Cancelled,System Issue,2026-02-22 08:00:00,2026-02-23 03:00:00,19.0,True,Very Slow
+10630,Fulfilment,New Order,Medium,Pending,Data Error,2026-02-22 10:00:00,2026-02-22 12:00:00,2.0,True,Fast
+10631,Sales,New Order,Medium,Pending,No Exception,2026-02-22 12:00:00,2026-02-22 20:00:00,8.0,False,Normal
+10632,Customer Support,Customer Query,Low,Delayed,No Exception,2026-02-22 14:00:00,2026-02-23 09:00:00,19.0,False,Very Slow
+10633,Sales,Payment Verification,Medium,Cancelled,Payment Issue,2026-02-22 16:00:00,2026-02-22 23:00:00,7.0,True,Normal
+10634,Sales,Order Processing,Medium,Delayed,System Issue,2026-02-22 18:00:00,2026-02-23 11:00:00,17.0,True,Very Slow
+10635,Verification,New Order,High,Cancelled,No Exception,2026-02-22 20:00:00,2026-02-23 02:00:00,6.0,False,Normal
+10636,Verification,Order Processing,Medium,Pending,No Exception,2026-02-22 22:00:00,2026-02-23 17:00:00,19.0,False,Very Slow
+10637,Sales,New Order,Low,Completed,Data Error,2026-02-23 00:00:00,2026-02-24 00:00:00,24.0,True,Very Slow
+10638,Fulfilment,Document Review,High,Completed,Missing Document,2026-02-23 02:00:00,2026-02-23 08:00:00,6.0,True,Normal
+10639,Verification,New Order,High,Completed,Payment Issue,2026-02-23 04:00:00,2026-02-23 06:00:00,2.0,True,Fast
+10640,Customer Support,Customer Query,Low,Completed,Payment Issue,2026-02-23 06:00:00,2026-02-23 12:00:00,6.0,True,Normal
+10641,Verification,Payment Verification,High,Completed,Missing Document,2026-02-23 08:00:00,2026-02-24 07:00:00,23.0,True,Very Slow
+10642,Verification,Document Review,High,Delayed,No Exception,2026-02-23 10:00:00,2026-02-23 15:00:00,5.0,False,Normal
+10643,Customer Support,New Order,Low,Cancelled,Data Error,2026-02-23 12:00:00,2026-02-24 07:00:00,19.0,True,Very Slow
+10644,Sales,Order Processing,High,Pending,Data Error,2026-02-23 14:00:00,2026-02-24 10:00:00,20.0,True,Very Slow
+10645,Customer Support,Document Review,Low,Delayed,Payment Issue,2026-02-23 16:00:00,2026-02-23 20:00:00,4.0,True,Fast
+10646,Sales,Document Review,Low,Cancelled,Data Error,2026-02-23 18:00:00,2026-02-24 16:00:00,22.0,True,Very Slow
+10647,Sales,New Order,Medium,Completed,Missing Document,2026-02-23 20:00:00,2026-02-24 13:00:00,17.0,True,Very Slow
+10648,Sales,Document Review,Medium,Cancelled,No Exception,2026-02-23 22:00:00,2026-02-24 09:00:00,11.0,False,Slow
+10649,Customer Support,Order Processing,High,Cancelled,Missing Document,2026-02-24 00:00:00,2026-02-24 04:00:00,4.0,True,Fast
+10650,Sales,Document Review,High,Completed,System Issue,2026-02-24 02:00:00,2026-02-24 15:00:00,13.0,True,Slow
+10651,Fulfilment,Order Processing,Low,Completed,Payment Issue,2026-02-24 04:00:00,2026-02-25 00:00:00,20.0,True,Very Slow
+10652,Customer Support,New Order,High,Completed,Data Error,2026-02-24 06:00:00,2026-02-24 23:00:00,17.0,True,Very Slow
+10653,Fulfilment,Payment Verification,Low,Pending,System Issue,2026-02-24 08:00:00,2026-02-24 17:00:00,9.0,True,Slow
+10654,Sales,Document Review,Low,Completed,Data Error,2026-02-24 10:00:00,2026-02-24 14:00:00,4.0,True,Fast
+10655,Verification,Payment Verification,High,Pending,No Exception,2026-02-24 12:00:00,2026-02-25 11:00:00,23.0,False,Very Slow
+10656,Sales,Order Processing,Low,Completed,No Exception,2026-02-24 14:00:00,2026-02-25 04:00:00,14.0,False,Slow
+10657,Fulfilment,Document Review,Medium,Pending,No Exception,2026-02-24 16:00:00,2026-02-25 11:00:00,19.0,False,Very Slow
+10658,Fulfilment,Customer Query,High,Cancelled,Data Error,2026-02-24 18:00:00,2026-02-24 21:00:00,3.0,True,Fast
+10659,Customer Support,Payment Verification,Medium,Delayed,System Issue,2026-02-24 20:00:00,2026-02-25 10:00:00,14.0,True,Slow
+10660,Verification,Document Review,High,Cancelled,No Exception,2026-02-24 22:00:00,2026-02-25 06:00:00,8.0,False,Normal
+10661,Customer Support,Payment Verification,Low,Cancelled,System Issue,2026-02-25 00:00:00,2026-02-26 00:00:00,24.0,True,Very Slow
+10662,Fulfilment,Document Review,High,Completed,Data Error,2026-02-25 02:00:00,2026-02-25 03:00:00,1.0,True,Fast
+10663,Sales,New Order,Medium,Pending,System Issue,2026-02-25 04:00:00,2026-02-25 14:00:00,10.0,True,Slow
+10664,Verification,Payment Verification,Low,Delayed,Data Error,2026-02-25 06:00:00,2026-02-26 00:00:00,18.0,True,Very Slow
+10665,Sales,Customer Query,High,Completed,Data Error,2026-02-25 08:00:00,2026-02-26 00:00:00,16.0,True,Slow
+10666,Sales,Customer Query,High,Completed,Payment Issue,2026-02-25 10:00:00,2026-02-25 18:00:00,8.0,True,Normal
+10667,Verification,Order Processing,High,Completed,Data Error,2026-02-25 12:00:00,2026-02-25 13:00:00,1.0,True,Fast
+10668,Customer Support,Document Review,Medium,Cancelled,Data Error,2026-02-25 14:00:00,2026-02-26 02:00:00,12.0,True,Slow
+10669,Sales,Payment Verification,Medium,Pending,Missing Document,2026-02-25 16:00:00,2026-02-26 00:00:00,8.0,True,Normal
+10670,Fulfilment,Order Processing,High,Pending,No Exception,2026-02-25 18:00:00,2026-02-26 18:00:00,24.0,False,Very Slow
+10671,Sales,Payment Verification,Low,Delayed,Payment Issue,2026-02-25 20:00:00,2026-02-26 12:00:00,16.0,True,Slow
+10672,Verification,Document Review,Low,Pending,Payment Issue,2026-02-25 22:00:00,2026-02-26 16:00:00,18.0,True,Very Slow
+10673,Verification,Customer Query,Medium,Pending,Payment Issue,2026-02-26 00:00:00,2026-02-26 04:00:00,4.0,True,Fast
+10674,Verification,New Order,Low,Completed,Missing Document,2026-02-26 02:00:00,2026-02-26 08:00:00,6.0,True,Normal
+10675,Customer Support,Customer Query,Medium,Completed,Data Error,2026-02-26 04:00:00,2026-02-26 16:00:00,12.0,True,Slow
+10676,Sales,Order Processing,High,Cancelled,No Exception,2026-02-26 06:00:00,2026-02-26 15:00:00,9.0,False,Slow
+10677,Customer Support,New Order,Medium,Completed,System Issue,2026-02-26 08:00:00,2026-02-26 23:00:00,15.0,True,Slow
+10678,Customer Support,Order Processing,Medium,Completed,Data Error,2026-02-26 10:00:00,2026-02-27 02:00:00,16.0,True,Slow
+10679,Verification,Document Review,High,Completed,Missing Document,2026-02-26 12:00:00,2026-02-27 12:00:00,24.0,True,Very Slow
+10680,Verification,New Order,Low,Completed,Data Error,2026-02-26 14:00:00,2026-02-27 02:00:00,12.0,True,Slow
+10681,Customer Support,Order Processing,Medium,Cancelled,Data Error,2026-02-26 16:00:00,2026-02-27 16:00:00,24.0,True,Very Slow
+10682,Sales,Document Review,Medium,Completed,Missing Document,2026-02-26 18:00:00,2026-02-27 17:00:00,23.0,True,Very Slow
+10683,Fulfilment,Customer Query,High,Delayed,Payment Issue,2026-02-26 20:00:00,2026-02-27 10:00:00,14.0,True,Slow
+10684,Customer Support,Document Review,Low,Delayed,Payment Issue,2026-02-26 22:00:00,2026-02-27 11:00:00,13.0,True,Slow
+10685,Sales,Payment Verification,Medium,Delayed,No Exception,2026-02-27 00:00:00,2026-02-27 02:00:00,2.0,False,Fast
+10686,Verification,Document Review,High,Delayed,No Exception,2026-02-27 02:00:00,2026-02-27 05:00:00,3.0,False,Fast
+10687,Verification,Document Review,Medium,Completed,Payment Issue,2026-02-27 04:00:00,2026-02-28 04:00:00,24.0,True,Very Slow
+10688,Sales,Payment Verification,High,Delayed,System Issue,2026-02-27 06:00:00,2026-02-28 04:00:00,22.0,True,Very Slow
+10689,Fulfilment,Order Processing,Low,Completed,Data Error,2026-02-27 08:00:00,2026-02-27 18:00:00,10.0,True,Slow
+10690,Verification,Order Processing,Low,Cancelled,System Issue,2026-02-27 10:00:00,2026-02-27 19:00:00,9.0,True,Slow
+10691,Verification,Document Review,Low,Delayed,Data Error,2026-02-27 12:00:00,2026-02-28 08:00:00,20.0,True,Very Slow
+10692,Verification,Payment Verification,Low,Pending,Payment Issue,2026-02-27 14:00:00,2026-02-27 22:00:00,8.0,True,Normal
+10693,Sales,Payment Verification,Medium,Delayed,No Exception,2026-02-27 16:00:00,2026-02-28 02:00:00,10.0,False,Slow
+10694,Customer Support,Customer Query,Medium,Delayed,No Exception,2026-02-27 18:00:00,2026-02-28 13:00:00,19.0,False,Very Slow
+10695,Verification,Order Processing,Low,Completed,System Issue,2026-02-27 20:00:00,2026-02-27 23:00:00,3.0,True,Fast
+10696,Customer Support,New Order,Low,Delayed,No Exception,2026-02-27 22:00:00,2026-02-28 22:00:00,24.0,False,Very Slow
+10697,Fulfilment,Order Processing,Low,Pending,Payment Issue,2026-02-28 00:00:00,2026-02-28 05:00:00,5.0,True,Normal
+10698,Verification,Order Processing,Medium,Completed,System Issue,2026-02-28 02:00:00,2026-02-28 05:00:00,3.0,True,Fast
+10699,Verification,Customer Query,Low,Completed,Data Error,2026-02-28 04:00:00,2026-02-28 20:00:00,16.0,True,Slow
+10700,Fulfilment,New Order,Low,Cancelled,No Exception,2026-02-28 06:00:00,2026-02-28 23:00:00,17.0,False,Very Slow
+10701,Verification,Customer Query,Low,Cancelled,Missing Document,2026-02-28 08:00:00,2026-02-28 23:00:00,15.0,True,Slow
+10702,Customer Support,New Order,High,Delayed,No Exception,2026-02-28 10:00:00,2026-02-28 13:00:00,3.0,False,Fast
+10703,Sales,Document Review,Low,Cancelled,Data Error,2026-02-28 12:00:00,2026-03-01 00:00:00,12.0,True,Slow
+10704,Customer Support,New Order,High,Cancelled,System Issue,2026-02-28 14:00:00,2026-02-28 23:00:00,9.0,True,Slow
+10705,Sales,Customer Query,High,Cancelled,Data Error,2026-02-28 16:00:00,2026-03-01 13:00:00,21.0,True,Very Slow
+10706,Sales,Order Processing,Low,Completed,Missing Document,2026-02-28 18:00:00,2026-03-01 06:00:00,12.0,True,Slow
+10707,Customer Support,New Order,High,Completed,Payment Issue,2026-02-28 20:00:00,2026-03-01 11:00:00,15.0,True,Slow
+10708,Customer Support,New Order,Low,Completed,No Exception,2026-02-28 22:00:00,2026-03-01 00:00:00,2.0,False,Fast
+10709,Customer Support,Payment Verification,Medium,Cancelled,System Issue,2026-03-01 00:00:00,2026-03-01 23:00:00,23.0,True,Very Slow
+10710,Customer Support,Order Processing,Medium,Completed,Payment Issue,2026-03-01 02:00:00,2026-03-01 20:00:00,18.0,True,Very Slow
+10711,Fulfilment,Document Review,Medium,Cancelled,Data Error,2026-03-01 04:00:00,2026-03-02 00:00:00,20.0,True,Very Slow
+10712,Verification,Customer Query,Medium,Completed,System Issue,2026-03-01 06:00:00,2026-03-01 18:00:00,12.0,True,Slow
+10713,Sales,Document Review,High,Completed,Payment Issue,2026-03-01 08:00:00,2026-03-02 07:00:00,23.0,True,Very Slow
+10714,Customer Support,Order Processing,Low,Pending,System Issue,2026-03-01 10:00:00,2026-03-01 14:00:00,4.0,True,Fast
+10715,Customer Support,New Order,Low,Delayed,Missing Document,2026-03-01 12:00:00,2026-03-02 11:00:00,23.0,True,Very Slow
+10716,Customer Support,New Order,Low,Cancelled,Missing Document,2026-03-01 14:00:00,2026-03-02 06:00:00,16.0,True,Slow
+10717,Fulfilment,Order Processing,Medium,Pending,No Exception,2026-03-01 16:00:00,2026-03-02 15:00:00,23.0,False,Very Slow
+10718,Customer Support,New Order,Medium,Completed,No Exception,2026-03-01 18:00:00,2026-03-02 10:00:00,16.0,False,Slow
+10719,Customer Support,New Order,Low,Cancelled,Missing Document,2026-03-01 20:00:00,2026-03-01 21:00:00,1.0,True,Fast
+10720,Customer Support,New Order,Medium,Completed,System Issue,2026-03-01 22:00:00,2026-03-02 20:00:00,22.0,True,Very Slow
+10721,Verification,Customer Query,Low,Delayed,Missing Document,2026-03-02 00:00:00,2026-03-02 02:00:00,2.0,True,Fast
+10722,Fulfilment,Customer Query,Low,Pending,No Exception,2026-03-02 02:00:00,2026-03-02 05:00:00,3.0,False,Fast
+10723,Customer Support,Payment Verification,Low,Delayed,Missing Document,2026-03-02 04:00:00,2026-03-03 01:00:00,21.0,True,Very Slow
+10724,Sales,Document Review,Low,Pending,Missing Document,2026-03-02 06:00:00,2026-03-03 02:00:00,20.0,True,Very Slow
+10725,Sales,Order Processing,Low,Completed,System Issue,2026-03-02 08:00:00,2026-03-03 01:00:00,17.0,True,Very Slow
+10726,Sales,Order Processing,Low,Delayed,Payment Issue,2026-03-02 10:00:00,2026-03-03 06:00:00,20.0,True,Very Slow
+10727,Fulfilment,Order Processing,Low,Delayed,No Exception,2026-03-02 12:00:00,2026-03-03 10:00:00,22.0,False,Very Slow
+10728,Fulfilment,Payment Verification,Medium,Completed,System Issue,2026-03-02 14:00:00,2026-03-03 11:00:00,21.0,True,Very Slow
+10729,Sales,Customer Query,Low,Delayed,Missing Document,2026-03-02 16:00:00,2026-03-02 17:00:00,1.0,True,Fast
+10730,Customer Support,Payment Verification,Low,Cancelled,Missing Document,2026-03-02 18:00:00,2026-03-03 14:00:00,20.0,True,Very Slow
+10731,Fulfilment,Order Processing,Medium,Pending,Payment Issue,2026-03-02 20:00:00,2026-03-03 02:00:00,6.0,True,Normal
+10732,Sales,Document Review,Medium,Pending,No Exception,2026-03-02 22:00:00,2026-03-03 13:00:00,15.0,False,Slow
+10733,Sales,New Order,Medium,Pending,No Exception,2026-03-03 00:00:00,2026-03-03 14:00:00,14.0,False,Slow
+10734,Customer Support,Customer Query,Low,Cancelled,Data Error,2026-03-03 02:00:00,2026-03-03 22:00:00,20.0,True,Very Slow
+10735,Verification,Customer Query,High,Pending,No Exception,2026-03-03 04:00:00,2026-03-03 19:00:00,15.0,False,Slow
+10736,Fulfilment,Payment Verification,High,Completed,Payment Issue,2026-03-03 06:00:00,2026-03-03 20:00:00,14.0,True,Slow
+10737,Customer Support,Customer Query,Medium,Delayed,Data Error,2026-03-03 08:00:00,2026-03-04 05:00:00,21.0,True,Very Slow
+10738,Sales,Order Processing,High,Cancelled,Data Error,2026-03-03 10:00:00,2026-03-04 10:00:00,24.0,True,Very Slow
+10739,Sales,Order Processing,Medium,Pending,Missing Document,2026-03-03 12:00:00,2026-03-03 17:00:00,5.0,True,Normal
+10740,Customer Support,Payment Verification,Low,Completed,Missing Document,2026-03-03 14:00:00,2026-03-03 20:00:00,6.0,True,Normal
+10741,Fulfilment,Order Processing,High,Delayed,No Exception,2026-03-03 16:00:00,2026-03-04 09:00:00,17.0,False,Very Slow
+10742,Verification,Document Review,Low,Delayed,Data Error,2026-03-03 18:00:00,2026-03-04 05:00:00,11.0,True,Slow
+10743,Verification,Payment Verification,High,Cancelled,Missing Document,2026-03-03 20:00:00,2026-03-04 12:00:00,16.0,True,Slow
+10744,Sales,Document Review,Low,Cancelled,Payment Issue,2026-03-03 22:00:00,2026-03-04 10:00:00,12.0,True,Slow
+10745,Fulfilment,New Order,High,Cancelled,Missing Document,2026-03-04 00:00:00,2026-03-04 15:00:00,15.0,True,Slow
+10746,Verification,Document Review,Low,Completed,Missing Document,2026-03-04 02:00:00,2026-03-05 01:00:00,23.0,True,Very Slow
+10747,Fulfilment,New Order,Low,Completed,Data Error,2026-03-04 04:00:00,2026-03-04 08:00:00,4.0,True,Fast
+10748,Fulfilment,New Order,High,Cancelled,Data Error,2026-03-04 06:00:00,2026-03-05 00:00:00,18.0,True,Very Slow
+10749,Sales,Document Review,Low,Pending,System Issue,2026-03-04 08:00:00,2026-03-05 05:00:00,21.0,True,Very Slow
+10750,Verification,Payment Verification,Low,Delayed,Payment Issue,2026-03-04 10:00:00,2026-03-04 13:00:00,3.0,True,Fast
+10751,Customer Support,Order Processing,Low,Delayed,Data Error,2026-03-04 12:00:00,2026-03-05 10:00:00,22.0,True,Very Slow
+10752,Sales,Order Processing,High,Completed,No Exception,2026-03-04 14:00:00,2026-03-04 22:00:00,8.0,False,Normal
+10753,Verification,New Order,High,Delayed,Payment Issue,2026-03-04 16:00:00,2026-03-05 15:00:00,23.0,True,Very Slow
+10754,Verification,New Order,Low,Pending,Payment Issue,2026-03-04 18:00:00,2026-03-04 21:00:00,3.0,True,Fast
+10755,Verification,Payment Verification,Low,Delayed,Data Error,2026-03-04 20:00:00,2026-03-05 04:00:00,8.0,True,Normal
+10756,Verification,Customer Query,High,Completed,Payment Issue,2026-03-04 22:00:00,2026-03-05 16:00:00,18.0,True,Very Slow
+10757,Verification,Document Review,High,Completed,Data Error,2026-03-05 00:00:00,2026-03-05 10:00:00,10.0,True,Slow
+10758,Fulfilment,New Order,Low,Pending,Missing Document,2026-03-05 02:00:00,2026-03-05 22:00:00,20.0,True,Very Slow
+10759,Sales,Order Processing,Low,Pending,System Issue,2026-03-05 04:00:00,2026-03-05 21:00:00,17.0,True,Very Slow
+10760,Fulfilment,Payment Verification,Low,Delayed,Missing Document,2026-03-05 06:00:00,2026-03-05 14:00:00,8.0,True,Normal
+10761,Customer Support,Document Review,Medium,Delayed,Data Error,2026-03-05 08:00:00,2026-03-06 07:00:00,23.0,True,Very Slow
+10762,Verification,Payment Verification,High,Completed,Data Error,2026-03-05 10:00:00,2026-03-05 21:00:00,11.0,True,Slow
+10763,Sales,Document Review,Medium,Pending,Missing Document,2026-03-05 12:00:00,2026-03-05 17:00:00,5.0,True,Normal
+10764,Verification,Document Review,High,Pending,No Exception,2026-03-05 14:00:00,2026-03-06 03:00:00,13.0,False,Slow
+10765,Sales,New Order,High,Pending,No Exception,2026-03-05 16:00:00,2026-03-06 13:00:00,21.0,False,Very Slow
+10766,Fulfilment,Payment Verification,High,Delayed,No Exception,2026-03-05 18:00:00,2026-03-06 17:00:00,23.0,False,Very Slow
+10767,Sales,Payment Verification,High,Pending,Data Error,2026-03-05 20:00:00,2026-03-06 01:00:00,5.0,True,Normal
+10768,Customer Support,Order Processing,High,Completed,Payment Issue,2026-03-05 22:00:00,2026-03-06 22:00:00,24.0,True,Very Slow
+10769,Customer Support,Order Processing,High,Completed,Data Error,2026-03-06 00:00:00,2026-03-06 13:00:00,13.0,True,Slow
+10770,Sales,New Order,High,Delayed,Payment Issue,2026-03-06 02:00:00,2026-03-06 08:00:00,6.0,True,Normal
+10771,Sales,New Order,Medium,Cancelled,Missing Document,2026-03-06 04:00:00,2026-03-06 09:00:00,5.0,True,Normal
+10772,Sales,Customer Query,Low,Delayed,System Issue,2026-03-06 06:00:00,2026-03-06 15:00:00,9.0,True,Slow
+10773,Sales,Order Processing,Low,Cancelled,Payment Issue,2026-03-06 08:00:00,2026-03-07 00:00:00,16.0,True,Slow
+10774,Customer Support,Document Review,Medium,Pending,No Exception,2026-03-06 10:00:00,2026-03-06 12:00:00,2.0,False,Fast
+10775,Verification,Payment Verification,Medium,Delayed,Data Error,2026-03-06 12:00:00,2026-03-06 13:00:00,1.0,True,Fast
+10776,Sales,New Order,Medium,Completed,Missing Document,2026-03-06 14:00:00,2026-03-06 22:00:00,8.0,True,Normal
+10777,Sales,Payment Verification,Medium,Pending,No Exception,2026-03-06 16:00:00,2026-03-07 11:00:00,19.0,False,Very Slow
+10778,Customer Support,Payment Verification,High,Completed,Missing Document,2026-03-06 18:00:00,2026-03-07 05:00:00,11.0,True,Slow
+10779,Customer Support,Customer Query,Low,Pending,System Issue,2026-03-06 20:00:00,2026-03-07 08:00:00,12.0,True,Slow
+10780,Fulfilment,Order Processing,High,Delayed,Data Error,2026-03-06 22:00:00,2026-03-07 10:00:00,12.0,True,Slow
+10781,Sales,New Order,Low,Cancelled,Data Error,2026-03-07 00:00:00,2026-03-07 07:00:00,7.0,True,Normal
+10782,Fulfilment,Payment Verification,Low,Pending,System Issue,2026-03-07 02:00:00,2026-03-07 15:00:00,13.0,True,Slow
+10783,Customer Support,New Order,Medium,Cancelled,Data Error,2026-03-07 04:00:00,2026-03-07 12:00:00,8.0,True,Normal
+10784,Customer Support,Document Review,High,Pending,Payment Issue,2026-03-07 06:00:00,2026-03-08 04:00:00,22.0,True,Very Slow
+10785,Verification,Customer Query,Medium,Completed,Missing Document,2026-03-07 08:00:00,2026-03-07 17:00:00,9.0,True,Slow
+10786,Sales,Document Review,High,Completed,No Exception,2026-03-07 10:00:00,2026-03-07 17:00:00,7.0,False,Normal
+10787,Fulfilment,New Order,Low,Pending,System Issue,2026-03-07 12:00:00,2026-03-08 09:00:00,21.0,True,Very Slow
+10788,Customer Support,New Order,Medium,Cancelled,Payment Issue,2026-03-07 14:00:00,2026-03-08 14:00:00,24.0,True,Very Slow
+10789,Customer Support,Order Processing,Medium,Delayed,No Exception,2026-03-07 16:00:00,2026-03-08 07:00:00,15.0,False,Slow
+10790,Fulfilment,Payment Verification,Low,Delayed,No Exception,2026-03-07 18:00:00,2026-03-07 20:00:00,2.0,False,Fast
+10791,Verification,Payment Verification,Low,Completed,System Issue,2026-03-07 20:00:00,2026-03-08 19:00:00,23.0,True,Very Slow
+10792,Customer Support,Document Review,Low,Delayed,Payment Issue,2026-03-07 22:00:00,2026-03-08 18:00:00,20.0,True,Very Slow
+10793,Sales,Customer Query,Medium,Completed,No Exception,2026-03-08 00:00:00,2026-03-08 12:00:00,12.0,False,Slow
+10794,Customer Support,Payment Verification,High,Delayed,No Exception,2026-03-08 02:00:00,2026-03-08 03:00:00,1.0,False,Fast
+10795,Sales,Order Processing,Medium,Pending,Payment Issue,2026-03-08 04:00:00,2026-03-09 03:00:00,23.0,True,Very Slow
+10796,Fulfilment,Document Review,High,Completed,Data Error,2026-03-08 06:00:00,2026-03-09 04:00:00,22.0,True,Very Slow
+10797,Sales,Document Review,Medium,Completed,No Exception,2026-03-08 08:00:00,2026-03-08 16:00:00,8.0,False,Normal
+10798,Fulfilment,Order Processing,Medium,Pending,Missing Document,2026-03-08 10:00:00,2026-03-08 15:00:00,5.0,True,Normal
+10799,Sales,Customer Query,Low,Completed,Payment Issue,2026-03-08 12:00:00,2026-03-09 03:00:00,15.0,True,Slow
+10800,Fulfilment,Order Processing,High,Delayed,No Exception,2026-03-08 14:00:00,2026-03-08 15:00:00,1.0,False,Fast
+10801,Sales,Customer Query,Medium,Delayed,System Issue,2026-03-08 16:00:00,2026-03-08 17:00:00,1.0,True,Fast
+10802,Verification,Order Processing,Medium,Completed,Missing Document,2026-03-08 18:00:00,2026-03-09 04:00:00,10.0,True,Slow
+10803,Sales,Order Processing,Low,Delayed,No Exception,2026-03-08 20:00:00,2026-03-09 18:00:00,22.0,False,Very Slow
+10804,Sales,New Order,Low,Cancelled,Missing Document,2026-03-08 22:00:00,2026-03-09 08:00:00,10.0,True,Slow
+10805,Verification,Document Review,High,Completed,Missing Document,2026-03-09 00:00:00,2026-03-09 21:00:00,21.0,True,Very Slow
+10806,Customer Support,Order Processing,Medium,Pending,Data Error,2026-03-09 02:00:00,2026-03-09 17:00:00,15.0,True,Slow
+10807,Customer Support,Order Processing,High,Cancelled,Missing Document,2026-03-09 04:00:00,2026-03-09 21:00:00,17.0,True,Very Slow
+10808,Sales,Payment Verification,Medium,Completed,Data Error,2026-03-09 06:00:00,2026-03-10 04:00:00,22.0,True,Very Slow
+10809,Verification,Document Review,High,Pending,Payment Issue,2026-03-09 08:00:00,2026-03-09 14:00:00,6.0,True,Normal
+10810,Sales,Payment Verification,Low,Delayed,Data Error,2026-03-09 10:00:00,2026-03-09 13:00:00,3.0,True,Fast
+10811,Fulfilment,Document Review,Medium,Pending,System Issue,2026-03-09 12:00:00,2026-03-10 01:00:00,13.0,True,Slow
+10812,Fulfilment,Payment Verification,High,Cancelled,No Exception,2026-03-09 14:00:00,2026-03-10 06:00:00,16.0,False,Slow
+10813,Sales,Order Processing,Low,Delayed,Payment Issue,2026-03-09 16:00:00,2026-03-10 00:00:00,8.0,True,Normal
+10814,Customer Support,Order Processing,Low,Completed,Payment Issue,2026-03-09 18:00:00,2026-03-10 09:00:00,15.0,True,Slow
+10815,Customer Support,New Order,High,Delayed,System Issue,2026-03-09 20:00:00,2026-03-10 13:00:00,17.0,True,Very Slow
+10816,Sales,Payment Verification,Medium,Completed,Data Error,2026-03-09 22:00:00,2026-03-10 15:00:00,17.0,True,Very Slow
+10817,Sales,Customer Query,Medium,Completed,No Exception,2026-03-10 00:00:00,2026-03-10 22:00:00,22.0,False,Very Slow
+10818,Fulfilment,New Order,Low,Pending,Data Error,2026-03-10 02:00:00,2026-03-10 15:00:00,13.0,True,Slow
+10819,Customer Support,Payment Verification,Medium,Pending,Missing Document,2026-03-10 04:00:00,2026-03-10 21:00:00,17.0,True,Very Slow
+10820,Sales,Payment Verification,Medium,Pending,Data Error,2026-03-10 06:00:00,2026-03-10 12:00:00,6.0,True,Normal
+10821,Fulfilment,New Order,Medium,Cancelled,Payment Issue,2026-03-10 08:00:00,2026-03-11 01:00:00,17.0,True,Very Slow
+10822,Customer Support,Order Processing,Low,Cancelled,No Exception,2026-03-10 10:00:00,2026-03-11 02:00:00,16.0,False,Slow
+10823,Verification,Payment Verification,High,Pending,Data Error,2026-03-10 12:00:00,2026-03-11 02:00:00,14.0,True,Slow
+10824,Fulfilment,Order Processing,Medium,Cancelled,No Exception,2026-03-10 14:00:00,2026-03-11 03:00:00,13.0,False,Slow
+10825,Customer Support,New Order,Low,Delayed,No Exception,2026-03-10 16:00:00,2026-03-10 22:00:00,6.0,False,Normal
+10826,Customer Support,Order Processing,Low,Delayed,Missing Document,2026-03-10 18:00:00,2026-03-10 21:00:00,3.0,True,Fast
+10827,Fulfilment,Document Review,High,Cancelled,Missing Document,2026-03-10 20:00:00,2026-03-11 10:00:00,14.0,True,Slow
+10828,Verification,Customer Query,Medium,Cancelled,Payment Issue,2026-03-10 22:00:00,2026-03-11 12:00:00,14.0,True,Slow
+10829,Fulfilment,Payment Verification,Medium,Delayed,System Issue,2026-03-11 00:00:00,2026-03-11 15:00:00,15.0,True,Slow
+10830,Customer Support,Customer Query,High,Completed,No Exception,2026-03-11 02:00:00,2026-03-11 10:00:00,8.0,False,Normal
+10831,Sales,Order Processing,High,Delayed,System Issue,2026-03-11 04:00:00,2026-03-11 19:00:00,15.0,True,Slow
+10832,Sales,Payment Verification,Low,Delayed,Payment Issue,2026-03-11 06:00:00,2026-03-12 04:00:00,22.0,True,Very Slow
+10833,Fulfilment,Order Processing,Low,Cancelled,No Exception,2026-03-11 08:00:00,2026-03-11 21:00:00,13.0,False,Slow
+10834,Customer Support,Document Review,High,Delayed,No Exception,2026-03-11 10:00:00,2026-03-12 03:00:00,17.0,False,Very Slow
+10835,Sales,New Order,Medium,Cancelled,System Issue,2026-03-11 12:00:00,2026-03-12 09:00:00,21.0,True,Very Slow
+10836,Customer Support,Payment Verification,Low,Cancelled,Data Error,2026-03-11 14:00:00,2026-03-12 14:00:00,24.0,True,Very Slow
+10837,Fulfilment,Document Review,Low,Pending,Missing Document,2026-03-11 16:00:00,2026-03-11 19:00:00,3.0,True,Fast
+10838,Sales,Document Review,Medium,Delayed,Data Error,2026-03-11 18:00:00,2026-03-12 00:00:00,6.0,True,Normal
+10839,Customer Support,Payment Verification,Low,Completed,System Issue,2026-03-11 20:00:00,2026-03-12 01:00:00,5.0,True,Normal
+10840,Sales,Order Processing,Medium,Pending,Missing Document,2026-03-11 22:00:00,2026-03-12 20:00:00,22.0,True,Very Slow
+10841,Fulfilment,Document Review,Medium,Cancelled,Data Error,2026-03-12 00:00:00,2026-03-12 17:00:00,17.0,True,Very Slow
+10842,Customer Support,Customer Query,Medium,Cancelled,Missing Document,2026-03-12 02:00:00,2026-03-13 01:00:00,23.0,True,Very Slow
+10843,Sales,Document Review,High,Completed,No Exception,2026-03-12 04:00:00,2026-03-12 06:00:00,2.0,False,Fast
+10844,Fulfilment,Order Processing,High,Cancelled,Data Error,2026-03-12 06:00:00,2026-03-12 21:00:00,15.0,True,Slow
+10845,Sales,Order Processing,High,Delayed,Missing Document,2026-03-12 08:00:00,2026-03-12 13:00:00,5.0,True,Normal
+10846,Sales,Customer Query,Medium,Pending,Missing Document,2026-03-12 10:00:00,2026-03-13 06:00:00,20.0,True,Very Slow
+10847,Verification,Document Review,Medium,Cancelled,Missing Document,2026-03-12 12:00:00,2026-03-12 18:00:00,6.0,True,Normal
+10848,Verification,Order Processing,High,Cancelled,Data Error,2026-03-12 14:00:00,2026-03-12 20:00:00,6.0,True,Normal
+10849,Fulfilment,Payment Verification,Low,Completed,Payment Issue,2026-03-12 16:00:00,2026-03-13 10:00:00,18.0,True,Very Slow
+10850,Verification,New Order,Medium,Delayed,Data Error,2026-03-12 18:00:00,2026-03-13 12:00:00,18.0,True,Very Slow
+10851,Fulfilment,New Order,Low,Cancelled,System Issue,2026-03-12 20:00:00,2026-03-13 00:00:00,4.0,True,Fast
+10852,Verification,New Order,Low,Completed,Data Error,2026-03-12 22:00:00,2026-03-13 15:00:00,17.0,True,Very Slow
+10853,Sales,Document Review,Medium,Cancelled,Missing Document,2026-03-13 00:00:00,2026-03-13 14:00:00,14.0,True,Slow
+10854,Fulfilment,Customer Query,Medium,Completed,No Exception,2026-03-13 02:00:00,2026-03-13 16:00:00,14.0,False,Slow
+10855,Fulfilment,Order Processing,Low,Completed,Data Error,2026-03-13 04:00:00,2026-03-13 17:00:00,13.0,True,Slow
+10856,Sales,Payment Verification,Low,Delayed,Data Error,2026-03-13 06:00:00,2026-03-13 13:00:00,7.0,True,Normal
+10857,Fulfilment,Payment Verification,High,Cancelled,Missing Document,2026-03-13 08:00:00,2026-03-13 20:00:00,12.0,True,Slow
+10858,Fulfilment,Document Review,High,Delayed,No Exception,2026-03-13 10:00:00,2026-03-14 09:00:00,23.0,False,Very Slow
+10859,Verification,New Order,Medium,Completed,No Exception,2026-03-13 12:00:00,2026-03-14 03:00:00,15.0,False,Slow
+10860,Fulfilment,Document Review,High,Pending,System Issue,2026-03-13 14:00:00,2026-03-14 09:00:00,19.0,True,Very Slow
+10861,Customer Support,Customer Query,High,Cancelled,Data Error,2026-03-13 16:00:00,2026-03-14 03:00:00,11.0,True,Slow
+10862,Sales,Customer Query,High,Pending,No Exception,2026-03-13 18:00:00,2026-03-14 09:00:00,15.0,False,Slow
+10863,Verification,Order Processing,High,Cancelled,No Exception,2026-03-13 20:00:00,2026-03-14 08:00:00,12.0,False,Slow
+10864,Verification,Order Processing,Low,Delayed,Payment Issue,2026-03-13 22:00:00,2026-03-14 01:00:00,3.0,True,Fast
+10865,Customer Support,Customer Query,Medium,Delayed,Payment Issue,2026-03-14 00:00:00,2026-03-14 17:00:00,17.0,True,Very Slow
+10866,Sales,Customer Query,High,Delayed,No Exception,2026-03-14 02:00:00,2026-03-14 05:00:00,3.0,False,Fast
+10867,Sales,Customer Query,Low,Delayed,System Issue,2026-03-14 04:00:00,2026-03-14 23:00:00,19.0,True,Very Slow
+10868,Verification,Document Review,Low,Delayed,No Exception,2026-03-14 06:00:00,2026-03-15 02:00:00,20.0,False,Very Slow
+10869,Fulfilment,Customer Query,Low,Pending,Missing Document,2026-03-14 08:00:00,2026-03-14 12:00:00,4.0,True,Fast
+10870,Verification,Payment Verification,High,Delayed,Data Error,2026-03-14 10:00:00,2026-03-14 13:00:00,3.0,True,Fast
+10871,Sales,New Order,High,Completed,System Issue,2026-03-14 12:00:00,2026-03-15 04:00:00,16.0,True,Slow
+10872,Customer Support,Customer Query,Medium,Completed,Missing Document,2026-03-14 14:00:00,2026-03-15 02:00:00,12.0,True,Slow
+10873,Verification,New Order,High,Pending,System Issue,2026-03-14 16:00:00,2026-03-15 00:00:00,8.0,True,Normal
+10874,Sales,Document Review,High,Cancelled,Missing Document,2026-03-14 18:00:00,2026-03-15 18:00:00,24.0,True,Very Slow
+10875,Verification,New Order,Low,Completed,Data Error,2026-03-14 20:00:00,2026-03-15 13:00:00,17.0,True,Very Slow
+10876,Fulfilment,Document Review,Medium,Cancelled,Data Error,2026-03-14 22:00:00,2026-03-15 05:00:00,7.0,True,Normal
+10877,Verification,Payment Verification,High,Pending,Payment Issue,2026-03-15 00:00:00,2026-03-15 11:00:00,11.0,True,Slow
+10878,Verification,Document Review,High,Cancelled,Missing Document,2026-03-15 02:00:00,2026-03-15 20:00:00,18.0,True,Very Slow
+10879,Sales,Document Review,Low,Cancelled,Payment Issue,2026-03-15 04:00:00,2026-03-15 05:00:00,1.0,True,Fast
+10880,Sales,Order Processing,Low,Cancelled,Missing Document,2026-03-15 06:00:00,2026-03-15 09:00:00,3.0,True,Fast
+10881,Sales,Customer Query,High,Cancelled,Payment Issue,2026-03-15 08:00:00,2026-03-15 12:00:00,4.0,True,Fast
+10882,Verification,Customer Query,Medium,Pending,Data Error,2026-03-15 10:00:00,2026-03-15 23:00:00,13.0,True,Slow
+10883,Fulfilment,Payment Verification,Medium,Completed,System Issue,2026-03-15 12:00:00,2026-03-15 18:00:00,6.0,True,Normal
+10884,Customer Support,Payment Verification,Low,Delayed,Payment Issue,2026-03-15 14:00:00,2026-03-16 04:00:00,14.0,True,Slow
+10885,Customer Support,Customer Query,Low,Cancelled,Missing Document,2026-03-15 16:00:00,2026-03-15 21:00:00,5.0,True,Normal
+10886,Sales,Order Processing,High,Completed,Missing Document,2026-03-15 18:00:00,2026-03-16 10:00:00,16.0,True,Slow
+10887,Sales,Customer Query,Low,Completed,Data Error,2026-03-15 20:00:00,2026-03-16 11:00:00,15.0,True,Slow
+10888,Verification,Order Processing,High,Pending,Missing Document,2026-03-15 22:00:00,2026-03-16 13:00:00,15.0,True,Slow
+10889,Customer Support,Payment Verification,Medium,Completed,No Exception,2026-03-16 00:00:00,2026-03-16 04:00:00,4.0,False,Fast
+10890,Sales,New Order,Medium,Pending,System Issue,2026-03-16 02:00:00,2026-03-16 10:00:00,8.0,True,Normal
+10891,Fulfilment,Payment Verification,High,Cancelled,Payment Issue,2026-03-16 04:00:00,2026-03-16 20:00:00,16.0,True,Slow
+10892,Fulfilment,Payment Verification,Low,Cancelled,System Issue,2026-03-16 06:00:00,2026-03-16 22:00:00,16.0,True,Slow
+10893,Sales,Document Review,Medium,Delayed,Data Error,2026-03-16 08:00:00,2026-03-16 12:00:00,4.0,True,Fast
+10894,Sales,Document Review,Low,Delayed,Payment Issue,2026-03-16 10:00:00,2026-03-16 23:00:00,13.0,True,Slow
+10895,Customer Support,Document Review,Medium,Delayed,Payment Issue,2026-03-16 12:00:00,2026-03-17 01:00:00,13.0,True,Slow
+10896,Customer Support,Document Review,High,Completed,No Exception,2026-03-16 14:00:00,2026-03-16 16:00:00,2.0,False,Fast
+10897,Verification,Order Processing,High,Cancelled,Data Error,2026-03-16 16:00:00,2026-03-16 19:00:00,3.0,True,Fast
+10898,Customer Support,Customer Query,High,Pending,Missing Document,2026-03-16 18:00:00,2026-03-17 16:00:00,22.0,True,Very Slow
+10899,Fulfilment,New Order,Medium,Delayed,No Exception,2026-03-16 20:00:00,2026-03-17 04:00:00,8.0,False,Normal
+10900,Fulfilment,Payment Verification,Low,Pending,No Exception,2026-03-16 22:00:00,2026-03-17 22:00:00,24.0,False,Very Slow
+10901,Sales,Order Processing,Low,Pending,System Issue,2026-03-17 00:00:00,2026-03-17 15:00:00,15.0,True,Slow
+10902,Customer Support,New Order,Low,Delayed,System Issue,2026-03-17 02:00:00,2026-03-17 13:00:00,11.0,True,Slow
+10903,Verification,Order Processing,Medium,Cancelled,System Issue,2026-03-17 04:00:00,2026-03-17 13:00:00,9.0,True,Slow
+10904,Fulfilment,Order Processing,Medium,Delayed,No Exception,2026-03-17 06:00:00,2026-03-17 13:00:00,7.0,False,Normal
+10905,Fulfilment,Payment Verification,Medium,Pending,Missing Document,2026-03-17 08:00:00,2026-03-17 21:00:00,13.0,True,Slow
+10906,Verification,Customer Query,Medium,Delayed,Payment Issue,2026-03-17 10:00:00,2026-03-17 12:00:00,2.0,True,Fast
+10907,Verification,Document Review,Medium,Pending,System Issue,2026-03-17 12:00:00,2026-03-17 20:00:00,8.0,True,Normal
+10908,Fulfilment,Customer Query,Low,Pending,Missing Document,2026-03-17 14:00:00,2026-03-17 21:00:00,7.0,True,Normal
+10909,Fulfilment,Payment Verification,Medium,Delayed,Data Error,2026-03-17 16:00:00,2026-03-18 16:00:00,24.0,True,Very Slow
+10910,Verification,Payment Verification,Medium,Completed,System Issue,2026-03-17 18:00:00,2026-03-18 06:00:00,12.0,True,Slow
+10911,Fulfilment,Payment Verification,Low,Delayed,Payment Issue,2026-03-17 20:00:00,2026-03-18 15:00:00,19.0,True,Very Slow
+10912,Sales,New Order,Medium,Completed,Data Error,2026-03-17 22:00:00,2026-03-18 05:00:00,7.0,True,Normal
+10913,Sales,Customer Query,Low,Pending,Data Error,2026-03-18 00:00:00,2026-03-18 10:00:00,10.0,True,Slow
+10914,Verification,Customer Query,Low,Pending,Payment Issue,2026-03-18 02:00:00,2026-03-18 18:00:00,16.0,True,Slow
+10915,Customer Support,Order Processing,High,Completed,System Issue,2026-03-18 04:00:00,2026-03-18 07:00:00,3.0,True,Fast
+10916,Verification,Order Processing,High,Pending,No Exception,2026-03-18 06:00:00,2026-03-18 16:00:00,10.0,False,Slow
+10917,Verification,Order Processing,High,Completed,Payment Issue,2026-03-18 08:00:00,2026-03-18 14:00:00,6.0,True,Normal
+10918,Customer Support,Payment Verification,High,Completed,Payment Issue,2026-03-18 10:00:00,2026-03-19 04:00:00,18.0,True,Very Slow
+10919,Customer Support,Customer Query,Medium,Pending,Payment Issue,2026-03-18 12:00:00,2026-03-19 06:00:00,18.0,True,Very Slow
+10920,Customer Support,Payment Verification,High,Cancelled,Data Error,2026-03-18 14:00:00,2026-03-18 19:00:00,5.0,True,Normal
+10921,Sales,New Order,Low,Completed,Missing Document,2026-03-18 16:00:00,2026-03-19 13:00:00,21.0,True,Very Slow
+10922,Fulfilment,Order Processing,Medium,Delayed,No Exception,2026-03-18 18:00:00,2026-03-19 01:00:00,7.0,False,Normal
+10923,Sales,Payment Verification,High,Delayed,System Issue,2026-03-18 20:00:00,2026-03-18 22:00:00,2.0,True,Fast
+10924,Fulfilment,Payment Verification,Low,Pending,System Issue,2026-03-18 22:00:00,2026-03-19 09:00:00,11.0,True,Slow
+10925,Sales,New Order,Medium,Cancelled,Missing Document,2026-03-19 00:00:00,2026-03-19 13:00:00,13.0,True,Slow
+10926,Fulfilment,Document Review,Medium,Pending,Payment Issue,2026-03-19 02:00:00,2026-03-20 01:00:00,23.0,True,Very Slow
+10927,Sales,Customer Query,High,Cancelled,No Exception,2026-03-19 04:00:00,2026-03-19 09:00:00,5.0,False,Normal
+10928,Customer Support,Document Review,Medium,Completed,System Issue,2026-03-19 06:00:00,2026-03-19 12:00:00,6.0,True,Normal
+10929,Verification,Order Processing,Low,Completed,System Issue,2026-03-19 08:00:00,2026-03-20 08:00:00,24.0,True,Very Slow
+10930,Sales,Payment Verification,Medium,Completed,Payment Issue,2026-03-19 10:00:00,2026-03-20 00:00:00,14.0,True,Slow
+10931,Fulfilment,New Order,Low,Completed,Missing Document,2026-03-19 12:00:00,2026-03-20 00:00:00,12.0,True,Slow
+10932,Customer Support,New Order,Medium,Delayed,No Exception,2026-03-19 14:00:00,2026-03-19 18:00:00,4.0,False,Fast
+10933,Sales,Customer Query,High,Delayed,Missing Document,2026-03-19 16:00:00,2026-03-20 15:00:00,23.0,True,Very Slow
+10934,Sales,Document Review,Low,Pending,Missing Document,2026-03-19 18:00:00,2026-03-20 00:00:00,6.0,True,Normal
+10935,Customer Support,Customer Query,Medium,Cancelled,No Exception,2026-03-19 20:00:00,2026-03-20 06:00:00,10.0,False,Slow
+10936,Sales,Payment Verification,Medium,Completed,No Exception,2026-03-19 22:00:00,2026-03-20 16:00:00,18.0,False,Very Slow
+10937,Verification,Customer Query,Medium,Completed,System Issue,2026-03-20 00:00:00,2026-03-20 15:00:00,15.0,True,Slow
+10938,Sales,New Order,Low,Cancelled,System Issue,2026-03-20 02:00:00,2026-03-20 10:00:00,8.0,True,Normal
+10939,Verification,New Order,Low,Cancelled,No Exception,2026-03-20 04:00:00,2026-03-20 13:00:00,9.0,False,Slow
+10940,Verification,Order Processing,Low,Pending,Data Error,2026-03-20 06:00:00,2026-03-20 11:00:00,5.0,True,Normal
+10941,Customer Support,Order Processing,High,Cancelled,System Issue,2026-03-20 08:00:00,2026-03-20 18:00:00,10.0,True,Slow
+10942,Sales,Payment Verification,High,Completed,Data Error,2026-03-20 10:00:00,2026-03-21 06:00:00,20.0,True,Very Slow
+10943,Customer Support,Document Review,Low,Completed,No Exception,2026-03-20 12:00:00,2026-03-20 18:00:00,6.0,False,Normal
+10944,Sales,Customer Query,Medium,Completed,System Issue,2026-03-20 14:00:00,2026-03-21 06:00:00,16.0,True,Slow
+10945,Sales,Payment Verification,High,Completed,Missing Document,2026-03-20 16:00:00,2026-03-21 16:00:00,24.0,True,Very Slow
+10946,Fulfilment,Order Processing,Low,Completed,No Exception,2026-03-20 18:00:00,2026-03-20 21:00:00,3.0,False,Fast
+10947,Sales,Customer Query,Medium,Pending,Payment Issue,2026-03-20 20:00:00,2026-03-21 06:00:00,10.0,True,Slow
+10948,Customer Support,Order Processing,High,Completed,Data Error,2026-03-20 22:00:00,2026-03-21 09:00:00,11.0,True,Slow
+10949,Verification,Customer Query,Medium,Pending,No Exception,2026-03-21 00:00:00,2026-03-21 11:00:00,11.0,False,Slow
+10950,Sales,Document Review,Medium,Completed,No Exception,2026-03-21 02:00:00,2026-03-21 19:00:00,17.0,False,Very Slow
+10951,Fulfilment,Payment Verification,Medium,Delayed,System Issue,2026-03-21 04:00:00,2026-03-21 08:00:00,4.0,True,Fast
+10952,Customer Support,Customer Query,Medium,Delayed,System Issue,2026-03-21 06:00:00,2026-03-21 10:00:00,4.0,True,Fast
+10953,Sales,New Order,High,Delayed,System Issue,2026-03-21 08:00:00,2026-03-22 01:00:00,17.0,True,Very Slow
+10954,Customer Support,New Order,High,Delayed,Payment Issue,2026-03-21 10:00:00,2026-03-21 19:00:00,9.0,True,Slow
+10955,Fulfilment,Customer Query,High,Pending,System Issue,2026-03-21 12:00:00,2026-03-22 07:00:00,19.0,True,Very Slow
+10956,Fulfilment,Customer Query,Low,Pending,No Exception,2026-03-21 14:00:00,2026-03-21 19:00:00,5.0,False,Normal
+10957,Customer Support,Customer Query,High,Cancelled,System Issue,2026-03-21 16:00:00,2026-03-22 14:00:00,22.0,True,Very Slow
+10958,Sales,New Order,Medium,Completed,Missing Document,2026-03-21 18:00:00,2026-03-22 18:00:00,24.0,True,Very Slow
+10959,Verification,New Order,High,Delayed,System Issue,2026-03-21 20:00:00,2026-03-22 02:00:00,6.0,True,Normal
+10960,Fulfilment,Customer Query,Medium,Pending,Payment Issue,2026-03-21 22:00:00,2026-03-22 01:00:00,3.0,True,Fast
+10961,Sales,Order Processing,Low,Completed,Missing Document,2026-03-22 00:00:00,2026-03-22 22:00:00,22.0,True,Very Slow
+10962,Sales,Order Processing,Medium,Completed,No Exception,2026-03-22 02:00:00,2026-03-22 03:00:00,1.0,False,Fast
+10963,Verification,Document Review,Medium,Pending,No Exception,2026-03-22 04:00:00,2026-03-23 00:00:00,20.0,False,Very Slow
+10964,Fulfilment,Payment Verification,Medium,Delayed,Data Error,2026-03-22 06:00:00,2026-03-23 04:00:00,22.0,True,Very Slow
+10965,Fulfilment,Order Processing,Low,Cancelled,Missing Document,2026-03-22 08:00:00,2026-03-23 00:00:00,16.0,True,Slow
+10966,Sales,New Order,High,Completed,Data Error,2026-03-22 10:00:00,2026-03-23 09:00:00,23.0,True,Very Slow
+10967,Sales,Order Processing,High,Cancelled,Missing Document,2026-03-22 12:00:00,2026-03-22 23:00:00,11.0,True,Slow
+10968,Verification,Document Review,Low,Delayed,Missing Document,2026-03-22 14:00:00,2026-03-23 03:00:00,13.0,True,Slow
+10969,Verification,Document Review,Medium,Delayed,Payment Issue,2026-03-22 16:00:00,2026-03-23 02:00:00,10.0,True,Slow
+10970,Fulfilment,Payment Verification,High,Cancelled,Data Error,2026-03-22 18:00:00,2026-03-22 21:00:00,3.0,True,Fast
+10971,Customer Support,Order Processing,Low,Delayed,Payment Issue,2026-03-22 20:00:00,2026-03-23 05:00:00,9.0,True,Slow
+10972,Fulfilment,New Order,High,Completed,Missing Document,2026-03-22 22:00:00,2026-03-23 10:00:00,12.0,True,Slow
+10973,Sales,New Order,Low,Cancelled,No Exception,2026-03-23 00:00:00,2026-03-23 23:00:00,23.0,False,Very Slow
+10974,Fulfilment,Customer Query,Medium,Delayed,Missing Document,2026-03-23 02:00:00,2026-03-23 16:00:00,14.0,True,Slow
+10975,Customer Support,New Order,High,Cancelled,Payment Issue,2026-03-23 04:00:00,2026-03-23 05:00:00,1.0,True,Fast
+10976,Verification,Payment Verification,Low,Completed,Data Error,2026-03-23 06:00:00,2026-03-24 00:00:00,18.0,True,Very Slow
+10977,Customer Support,Payment Verification,High,Delayed,Data Error,2026-03-23 08:00:00,2026-03-24 01:00:00,17.0,True,Very Slow
+10978,Customer Support,New Order,High,Completed,Payment Issue,2026-03-23 10:00:00,2026-03-23 19:00:00,9.0,True,Slow
+10979,Customer Support,New Order,High,Delayed,Data Error,2026-03-23 12:00:00,2026-03-23 21:00:00,9.0,True,Slow
+10980,Verification,Customer Query,High,Pending,System Issue,2026-03-23 14:00:00,2026-03-24 13:00:00,23.0,True,Very Slow
+10981,Customer Support,New Order,Low,Delayed,No Exception,2026-03-23 16:00:00,2026-03-24 02:00:00,10.0,False,Slow
+10982,Customer Support,Customer Query,Medium,Cancelled,No Exception,2026-03-23 18:00:00,2026-03-24 13:00:00,19.0,False,Very Slow
+10983,Customer Support,Customer Query,Low,Delayed,No Exception,2026-03-23 20:00:00,2026-03-24 11:00:00,15.0,False,Slow
+10984,Sales,New Order,Low,Completed,Data Error,2026-03-23 22:00:00,2026-03-24 03:00:00,5.0,True,Normal
+10985,Customer Support,Document Review,Low,Completed,Data Error,2026-03-24 00:00:00,2026-03-24 15:00:00,15.0,True,Slow
+10986,Verification,Document Review,Medium,Delayed,Missing Document,2026-03-24 02:00:00,2026-03-24 22:00:00,20.0,True,Very Slow
+10987,Customer Support,Customer Query,High,Cancelled,Missing Document,2026-03-24 04:00:00,2026-03-25 03:00:00,23.0,True,Very Slow
+10988,Customer Support,New Order,High,Pending,No Exception,2026-03-24 06:00:00,2026-03-24 08:00:00,2.0,False,Fast
+10989,Verification,Document Review,High,Cancelled,System Issue,2026-03-24 08:00:00,2026-03-24 21:00:00,13.0,True,Slow
+10990,Customer Support,New Order,Medium,Pending,Missing Document,2026-03-24 10:00:00,2026-03-25 10:00:00,24.0,True,Very Slow
+10991,Verification,New Order,High,Completed,Missing Document,2026-03-24 12:00:00,2026-03-25 04:00:00,16.0,True,Slow
+10992,Customer Support,New Order,Medium,Cancelled,Data Error,2026-03-24 14:00:00,2026-03-25 05:00:00,15.0,True,Slow
+10993,Verification,Order Processing,High,Pending,System Issue,2026-03-24 16:00:00,2026-03-25 02:00:00,10.0,True,Slow
+10994,Customer Support,New Order,High,Delayed,No Exception,2026-03-24 18:00:00,2026-03-25 08:00:00,14.0,False,Slow
+10995,Customer Support,Order Processing,Low,Completed,Missing Document,2026-03-24 20:00:00,2026-03-25 06:00:00,10.0,True,Slow
+10996,Sales,Customer Query,Medium,Delayed,System Issue,2026-03-24 22:00:00,2026-03-25 12:00:00,14.0,True,Slow
+10997,Sales,Document Review,Low,Completed,System Issue,2026-03-25 00:00:00,2026-03-25 23:00:00,23.0,True,Very Slow
+10998,Customer Support,Document Review,Low,Cancelled,No Exception,2026-03-25 02:00:00,2026-03-25 11:00:00,9.0,False,Slow
+10999,Customer Support,Document Review,Low,Cancelled,System Issue,2026-03-25 04:00:00,2026-03-25 18:00:00,14.0,True,Slow
+11000,Fulfilment,Document Review,Medium,Completed,System Issue,2026-03-25 06:00:00,2026-03-25 09:00:00,3.0,True,Fast
